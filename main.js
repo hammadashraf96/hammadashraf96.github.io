@@ -125,13 +125,21 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
     runBtn.textContent = stopped ? "Run" : "Stop";
   }
 
-  canvas.addEventListener("pointermove", (e) => {
+  // Mouse: the sine follows the pointer. Touch: a tap or a sideways drag sets it, and it stays there for a few seconds.
+  let release = 0;
+  function follow(e) {
     const r = canvas.getBoundingClientRect();
     targetX = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
-    mouseInside = true;
+    mouseInside = true; clearTimeout(release);
     if (stopped) { mouseX = targetX; draw(); }
+  }
+  canvas.addEventListener("pointerdown", follow);
+  canvas.addEventListener("pointermove", (e) => { if (e.pointerType === "mouse" || e.buttons) follow(e); });
+  canvas.addEventListener("pointerleave", (e) => {
+    clearTimeout(release);
+    if (e.pointerType === "mouse") mouseInside = false;
+    else release = setTimeout(() => { mouseInside = false; }, 4000);
   });
-  canvas.addEventListener("pointerleave", () => { mouseInside = false; });
   runBtn.addEventListener("click", () => { stopped = !stopped; update(); });
   document.querySelectorAll(".ch").forEach((b) => b.addEventListener("click", () => {
     on[b.dataset.ch] = !on[b.dataset.ch];
