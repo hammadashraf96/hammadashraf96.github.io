@@ -18,7 +18,7 @@
     const page = {"about": "about.html", "skills": "skills.html", "experience": "experience.html", "projects": "projects.html", "contact": "contact.html"}[location.hash.slice(1)];
     if (page) location.replace(page + location.search);
   </script>
-  <link rel="stylesheet" href="styles.css?v=colour1" />
+  <link rel="stylesheet" href="styles.css?v=chan1" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -49,7 +49,7 @@
           <a class="btn" href="contact.html">Get in touch</a>
         </div>
       </div>
-      <div class="scope" role="group" aria-label="Oscilloscope. Move the pointer across it, or touch it, to change the sine frequency.">
+      <div class="scope" role="group" aria-label="Oscilloscope. Point at a trace, or touch it, and move sideways to change it.">
         <div class="scope-top">
           <button type="button" class="ch" data-ch="1" aria-pressed="true" style="--c: var(--color-ch1)">Sine</button>
           <button type="button" class="ch" data-ch="2" aria-pressed="true" style="--c: var(--color-ch2)">CAN bus</button>
@@ -59,7 +59,7 @@
         </div>
         <canvas id="scope" aria-hidden="true"></canvas>
         <dl class="scope-read">
-          <div><dt>Frequency</dt><dd id="meas-freq">81.1 Hz</dd></div>
+          <div><dt id="meas-name">Sine frequency</dt><dd id="meas-freq">81.1 Hz</dd></div>
           <div><dt>Peak to peak</dt><dd id="meas-vpp">2.30 V</dd></div>
           <div><dt>Time base</dt><dd>5.00 ms/div</dd></div>
         </dl>
@@ -72,6 +72,6 @@
     <p>Hand-built in HTML, CSS and JavaScript, no framework. Line drawing by <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">Hairline</a>.</p>
   </footer>
 
-  <script src="main.js?v=colour1" defer></script>
+  <script src="main.js?v=chan1" defer></script>
 </body>
 </html>
