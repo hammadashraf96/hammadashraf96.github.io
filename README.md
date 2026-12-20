@@ -7,13 +7,15 @@ Hand-built with plain HTML, CSS and JavaScript. No framework and no build step: 
 
 | File | What it is |
 |---|---|
-| `index.html` | All page content (about, skills, experience, projects, contact) |
+| `index.html` | Home page with the working oscilloscope |
+| `about.html`, `skills.html`, `experience.html`, `projects.html`, `contact.html` | One page per tab. The header is repeated in each, so change it in all of them |
+| `pick.js` | Turns a `data-pick` block into buttons that open one item at a time |
 | `styles.css` | Styling. All colours, sizes and fonts are CSS variables at the top |
 | `main.js` | Working oscilloscope, project filters, contact form |
 | `favicon.svg` | Logo / tab icon |
 
 ## Editing
-Change text in `index.html`, commit, push to `main`. GitHub Pages republishes in about a minute.
+Change text in the page it belongs to, commit, push to `main`. GitHub Pages republishes in about a minute.
 Preview locally with `python3 -m http.server` and open http://localhost:8000.
 
 ## Contact form
