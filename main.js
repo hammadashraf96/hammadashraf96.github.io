@@ -203,6 +203,10 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 
   const setStatus = (msg, cls = "") => { status.textContent = msg; status.className = `form-status mono ${cls}`; };
 
+  // A link can fill in the subject, e.g. /?subject=Issue%3A%20My%20app#contact
+  const topic = new URLSearchParams(location.search).get("subject");
+  if (topic && !form.elements.subject.value) form.elements.subject.value = topic.replace(/\s+/g, " ").trim().slice(0, 150);
+
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const data = Object.fromEntries(new FormData(form));
