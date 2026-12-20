@@ -8,8 +8,8 @@ Hand-built with plain HTML, CSS and JavaScript. No framework and no build step: 
 | File | What it is |
 |---|---|
 | `index.html` | All page content (about, skills, experience, projects, contact) |
-| `styles.css` | Styling. Oscilloscope theme; channel colours are CSS variables at the top |
-| `main.js` | Animated oscilloscope hero, scroll reveals, project filters, contact form |
+| `styles.css` | Styling. All colours, sizes and fonts are CSS variables at the top |
+| `main.js` | Working oscilloscope, project filters, contact form |
 | `favicon.svg` | Logo / tab icon |
 
 ## Editing
@@ -21,3 +21,7 @@ Sends through [EmailJS](https://www.emailjs.com/) with the subject `GITHUB-Portf
 Fill in `serviceId`, `templateId` and `publicKey` at the top of `main.js`. In the EmailJS template set **Subject** to `{{subject}}`
 and use `{{from_name}}`, `{{from_email}}` and `{{message}}` in the body (Reply-To: `{{from_email}}`).
 Until those are filled in, the form opens the visitor's email app with the same subject line.
+
+## Site design
+
+The page in `index.html` and `styles.css` uses a theme adapted from Console in [Hallmark](https://github.com/Nutlope/hallmark) (MIT) and a token scale after [Astryx](https://github.com/meta/astryx) (MIT). The line drawing is [Hairline](https://github.com/lucasmarkes/hairline) (MIT, license in `vendor/`). Fonts are self-hosted (SIL Open Font License). The project list takes its structure from [Project Index](https://21st.dev/@ssychui/components/project-index) on 21st.dev.
