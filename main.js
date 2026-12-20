@@ -54,7 +54,12 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   const TIME_PER_DIV = 0.005; // 5 ms/div, shown in the readout
   const on = { 1: true, 2: true, 3: true, 4: true };
 
-  let w = 0, h = 0, mouseX = 0.62, targetX = 0.62, mouseInside = false;
+  let w = 0, h = 0, mouseInside = false, active = 1;
+  // Each channel has one setting from 0 to 1 that the pointer changes: sine frequency, CAN bit rate, ring frequency, voice pitch
+  const pos = { 1: 0.62, 2: 0.5, 3: 0.5, 4: 0.5 }, target = { ...pos };
+  const ROW = { 1: 0.42, 2: 0.9, 3: 0.16, 4: 0.7 }; // where each trace sits, as a share of the height
+  const NAME = { 1: "Sine frequency", 2: "CAN bit rate", 3: "Ring frequency", 4: "Voice pitch" };
+  const nameEl = document.getElementById("meas-name");
   let t = 0, last = 0, raf = 0, visible = true, stopped = reduceMotion;
 
   // A fixed pseudo-random CAN-style bit pattern
@@ -91,45 +96,52 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   function draw() {
     ctx.clearRect(0, 0, w, h);
     graticule();
-    const dy = h / DIV_Y;
+    const dy = h / DIV_Y, screen = DIV_X * TIME_PER_DIV, f = {}, meas = {};
 
-    // Ring-down after each step
-    const y3 = h * 0.16, period = w / 2.2, shift = (t * 40) % period;
-    trace(3, (x) => { const p = ((x + shift) % period) / period; return y3 - Math.exp(-p * 7) * Math.sin(p * 46) * dy * 0.9; });
+    // Ring-down after each step; the pointer sets how fast it rings
+    const ringK = 20 + pos[3] * 70, period = w / 2.2, shift = (t * 40) % period;
+    f[3] = (x) => { const p = ((x + shift) % period) / period; return h * ROW[3] - Math.exp(-p * 7) * Math.sin(p * ringK) * dy * 0.9; };
+    meas[3] = [`${(ringK / (2 * Math.PI) / (screen / 2.2)).toFixed(0)} Hz`, "1.80 V"];
 
-    // Sine: its frequency follows the pointer
-    const cycles = 1.5 + mouseX * 5.5, amp = dy * 1.15, y1 = h * 0.42;
-    const sine = (x) => y1 - Math.sin((x / w) * cycles * Math.PI * 2 - t * 1.4) * amp;
-    trace(1, sine);
+    // Sine; the pointer sets its frequency
+    const cycles = 1.5 + pos[1] * 5.5, amp = dy * 1.15;
+    f[1] = (x) => h * ROW[1] - Math.sin((x / w) * cycles * Math.PI * 2 - t * 1.4) * amp;
+    meas[1] = [`${(cycles / screen).toFixed(1)} Hz`, `${(2 * amp / dy).toFixed(2)} V`];
 
-    // Voice: a carrier inside a slow syllable envelope
-    const y4 = h * 0.7;
-    trace(4, (x) => { const u = x / w * 9 + t * 0.5; const env = Math.max(0, Math.sin(u * 1.3) * Math.sin(u * 0.47 + 1)); return y4 - env * Math.sin(u * 23) * Math.cos(u * 7.1) * dy * 0.85; });
+    // Voice: a carrier inside a slow syllable envelope; the pointer sets the pitch
+    const carrier = 12 + pos[4] * 28;
+    f[4] = (x) => { const u = x / w * 9 + t * 0.5; const env = Math.max(0, Math.sin(u * 1.3) * Math.sin(u * 0.47 + 1)); return h * ROW[4] - env * Math.sin(u * carrier) * Math.cos(u * 7.1) * dy * 0.85; };
+    meas[4] = [`${(carrier * 9 / (2 * Math.PI) / screen).toFixed(0)} Hz`, "1.70 V"];
 
-    // CAN-style bit stream
-    const y2 = h * 0.94, hi = dy * 0.6, bitW = Math.max(12, w / 46), edge = 2;
+    // CAN-style bit stream; the pointer sets the bit rate
+    const y2 = h * 0.94, hi = dy * 0.6, perScreen = Math.min(20 + pos[2] * 70, w / 6), bitW = w / perScreen, edge = 2;
     const offset = (t * 50) % (bits.length * bitW);
-    trace(2, (x) => {
-      const p = (x + offset) / bitW, i = Math.floor(p) % bits.length, f = (p - Math.floor(p)) * bitW;
+    f[2] = (x) => {
+      const p = (x + offset) / bitW, i = Math.floor(p) % bits.length, fr = (p - Math.floor(p)) * bitW;
       const cur = bits[i] ? 0 : 1, prev = bits[(i - 1 + bits.length) % bits.length] ? 0 : 1;
-      return y2 - (f < edge ? prev + (cur - prev) * (f / edge) : cur) * hi;
-    });
+      return y2 - (fr < edge ? prev + (cur - prev) * (fr / edge) : cur) * hi;
+    };
+    meas[2] = [`${Math.round(perScreen / screen)} bit/s`, "0.60 V"];
 
-    if (on[1]) {
-      const cx = mouseX * w;
+    for (const ch of [3, 1, 4, 2]) trace(ch, f[ch]);
+
+    if (on[active]) {
+      const cx = pos[active] * w;
       ctx.strokeStyle = C.cursor; ctx.setLineDash([3, 5]); ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(cx, 0); ctx.lineTo(cx, h); ctx.stroke(); ctx.setLineDash([]);
-      ctx.fillStyle = C[1]; ctx.beginPath(); ctx.arc(cx, sine(cx), 4.5, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = C[active]; ctx.beginPath(); ctx.arc(cx, f[active](cx), 4.5, 0, Math.PI * 2); ctx.fill();
+      nameEl.textContent = NAME[active];
+      [freqEl.textContent, vppEl.textContent] = meas[active];
+    } else {
+      nameEl.textContent = "Channel off"; freqEl.textContent = vppEl.textContent = "—";
     }
-    freqEl.textContent = `${(cycles / (DIV_X * TIME_PER_DIV)).toFixed(1)} Hz`;
-    vppEl.textContent = `${(2 * amp / dy).toFixed(2)} V`;
   }
 
   function loop(now) {
     const dt = Math.min(0.05, (now - last) / 1000 || 0); last = now;
     t += dt;
-    if (!mouseInside) targetX = 0.55 + Math.sin(t * 0.35) * 0.25; // idle sweep
-    mouseX += (targetX - mouseX) * 0.08;
+    if (!mouseInside) target[1] = 0.55 + Math.sin(t * 0.35) * 0.25; // the sine sweeps by itself until someone takes over
+    for (const ch in pos) pos[ch] += (target[ch] - pos[ch]) * 0.08;
     draw();
     raf = requestAnimationFrame(loop);
   }
@@ -139,16 +151,22 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
     runBtn.textContent = stopped ? "Run" : "Stop";
   }
 
-  // Mouse: the sine follows the pointer. Touch: a tap or a sideways drag sets it, and it stays there for a few seconds.
+  // Point at a trace, or touch it, to pick it; moving sideways changes its setting.
+  // A touch drag keeps the trace it started on, and the setting stays for a few seconds after the finger lifts.
   let release = 0;
-  function follow(e) {
+  function follow(e, pick) {
     const r = canvas.getBoundingClientRect();
-    targetX = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+    if (pick) {
+      const y = (e.clientY - r.top) / r.height;
+      const near = Object.keys(ROW).filter((ch) => on[ch]).sort((a, b) => Math.abs(ROW[a] - y) - Math.abs(ROW[b] - y))[0];
+      if (near) active = +near;
+    }
+    target[active] = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
     mouseInside = true; clearTimeout(release);
-    if (stopped) { mouseX = targetX; draw(); }
+    if (stopped) { pos[active] = target[active]; draw(); }
   }
-  canvas.addEventListener("pointerdown", follow);
-  canvas.addEventListener("pointermove", (e) => { if (e.pointerType === "mouse" || e.buttons) follow(e); });
+  canvas.addEventListener("pointerdown", (e) => follow(e, true));
+  canvas.addEventListener("pointermove", (e) => { if (e.pointerType === "mouse") follow(e, true); else if (e.buttons) follow(e, false); });
   canvas.addEventListener("pointerleave", (e) => {
     clearTimeout(release);
     if (e.pointerType === "mouse") mouseInside = false;
@@ -158,6 +176,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   document.querySelectorAll(".ch").forEach((b) => b.addEventListener("click", () => {
     on[b.dataset.ch] = !on[b.dataset.ch];
     b.setAttribute("aria-pressed", on[b.dataset.ch]);
+    if (!on[active]) active = +(Object.keys(on).find((ch) => on[ch]) || active);
     draw();
   }));
 
