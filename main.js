@@ -33,8 +33,22 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   const freqEl = document.getElementById("meas-freq");
   const vppEl = document.getElementById("meas-vpp");
   const runBtn = document.getElementById("scope-run");
-  const css = getComputedStyle(document.documentElement);
-  const color = (name) => css.getPropertyValue(`--color-${name}`).trim();
+  // Canvas colours. Safari's canvas ignores oklch() and draws black, so those are converted to rgb() here.
+  const probe = document.createElement("span");
+  probe.hidden = true; document.body.append(probe);
+  function toRgb(c) {
+    ctx.fillStyle = "#010203"; ctx.fillStyle = c;
+    if (ctx.fillStyle !== "#010203") return c; // the canvas understood it
+    const m = c.match(/oklch\(\s*([\d.]+)(%?)\s+([\d.]+)\s+([\d.]+)/);
+    if (!m) return c;
+    const L = +m[1] / (m[2] ? 100 : 1), C = +m[3], h = +m[4] * Math.PI / 180;
+    const a = C * Math.cos(h), b = C * Math.sin(h);
+    const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3, mm = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3, s = (L - 0.0894841775 * a - 1.291485548 * b) ** 3;
+    const lin = [4.0767416621 * l - 3.3077115913 * mm + 0.2309699292 * s, -1.2684380046 * l + 2.6097574011 * mm - 0.3413193965 * s, -0.0041960863 * l - 0.7034186147 * mm + 1.707614701 * s];
+    const v = lin.map((x) => Math.round(255 * Math.min(1, Math.max(0, x <= 0.0031308 ? 12.92 * x : 1.055 * x ** (1 / 2.4) - 0.055))));
+    return `rgb(${v.join(", ")})`;
+  }
+  const color = (name) => { probe.style.color = `var(--color-${name})`; return toRgb(getComputedStyle(probe).color); };
   const C = { 1: color("ch1"), 2: color("ch2"), 3: color("ch3"), 4: color("ch4"), grid: color("rule"), cursor: color("muted") };
   const DIV_X = 10, DIV_Y = 8;
   const TIME_PER_DIV = 0.005; // 5 ms/div, shown in the readout
