@@ -147,17 +147,20 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 
 /* ---------- 3. PROJECT FILTERS, LINE DRAWING, YEAR ---------- */
 (function ui() {
+  // Filters hide entries in the project picker; if the open one goes, the first match opens
   const buttons = document.querySelectorAll(".filter");
-  const projects = document.querySelectorAll(".project");
+  const projects = [...document.querySelectorAll(".project")];
+  const tabOf = (p) => document.getElementById(`${p.id}-tab`);
   buttons.forEach((b) => b.addEventListener("click", () => {
     buttons.forEach((x) => { x.classList.toggle("active", x === b); x.setAttribute("aria-pressed", x === b); });
     const f = b.dataset.filter;
-    projects.forEach((p) => { p.hidden = f !== "all" && !p.dataset.tags.split(" ").includes(f); });
+    projects.forEach((p) => { tabOf(p).hidden = f !== "all" && !p.dataset.tags.split(" ").includes(f); });
+    if (projects.some((p) => !p.hidden && tabOf(p).hidden)) tabOf(projects.find((p) => !tabOf(p).hidden)).click();
   }));
 
-  // The dish only loads when the contact section is near
+  // The dish is on the contact page only
   const dishEl = document.getElementById("dish");
-  new IntersectionObserver(async ([e], io) => {
+  if (dishEl) new IntersectionObserver(async ([e], io) => {
     if (!e.isIntersecting) return;
     io.disconnect();
     try { (await import("./vendor/hairline-dish.js")).dish(dishEl, { theme: "dark", label: "A dish antenna that turns toward the pointer." }); }
@@ -177,7 +180,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 
   const setStatus = (msg, cls = "") => { status.textContent = msg; status.className = `form-status ${cls}`; };
 
-  // A link can fill in the subject, e.g. /?subject=Issue%3A%20My%20app#contact
+  // A link can fill in the subject, e.g. /?subject=Issue%3A%20My%20app#contact (the home page passes it on to contact.html)
   const topic = new URLSearchParams(location.search).get("subject");
   if (topic && !form.elements.subject.value) form.elements.subject.value = topic.replace(/\s+/g, " ").trim().slice(0, 150);
 

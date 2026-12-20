@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Hammad Ashraf</title>
+  <meta name="description" content="Send a message to Hammad Ashraf." />
+  <meta name="author" content="Hammad Ashraf" />
+  <meta name="theme-color" content="#0c1013" />
+  <meta property="og:title" content="Hammad Ashraf, Test &amp; Validation Engineer" />
+  <meta property="og:description" content="Hardware bring-up, ATE platforms, flying probe and the automation that ties them together." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hammadashraf96.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=pages1" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="nav-wrap">
+    <header class="nav container" id="nav">
+      <div class="nav-bar">
+        <a class="brand" href="index.html">Hammad Ashraf</a>
+        <nav aria-label="Pages">
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="experience.html">Experience</a>
+          <a href="projects.html">Projects</a>
+        </nav>
+        <a href="https://github.com/hammadashraf96" class="nav-gh" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <a href="contact.html" aria-current="page" class="btn nav-cta">Contact</a>
+      </div>
+    </header>
+  </div>
+
+    <main id="main">
+    <section class="page container">
+      <div class="contact-wrap">
+        <div>
+          <h1 class="title">Send a signal</h1>
+          <p class="lead">Hiring, collaborating, or curious about a project? Drop a message and it lands straight in my inbox.</p>
+          <ul class="contact-links">
+            <li><a href="mailto:hammadashraf96@gmail.com">hammadashraf96@gmail.com</a></li>
+            <li><a href="https://github.com/hammadashraf96" target="_blank" rel="noopener">github.com/hammadashraf96</a></li>
+          </ul>
+          <div class="figure-line" id="dish"></div>
+        </div>
+        <form class="form" id="contact-form" novalidate>
+          <div class="row">
+            <label>Name<input name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Your name" /></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200" placeholder="you@company.com" /></label>
+          </div>
+          <label>Subject<input name="subject" type="text" required maxlength="150" placeholder="What's this about?" /></label>
+          <label>Message<textarea name="message" rows="6" required maxlength="5000" placeholder="Tell me a bit more"></textarea></label>
+          <input type="text" name="company_website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="form-foot">
+            <button class="btn btn--primary" type="submit" id="send-btn">Send message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year">2026</span> Hammad Ashraf</p>
+    <p>Hand-built in HTML, CSS and JavaScript, no framework. Line drawing by <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">Hairline</a>.</p>
+  </footer>
+
+  <script src="pick.js?v=1"></script>
+  <script src="main.js?v=pages1" defer></script>
+</body>
+</html>
