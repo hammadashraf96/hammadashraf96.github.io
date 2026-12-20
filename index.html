@@ -13,7 +13,12 @@
   <meta property="og:url" content="https://hammadashraf96.github.io/" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preload" href="fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=console2" />
+  <script>
+    // Links to the old one-page sections go to their own pages
+    const page = {"about": "about.html", "skills": "skills.html", "experience": "experience.html", "projects": "projects.html", "contact": "contact.html"}[location.hash.slice(1)];
+    if (page) location.replace(page + location.search);
+  </script>
+  <link rel="stylesheet" href="styles.css?v=pages1" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -21,27 +26,27 @@
   <div class="nav-wrap">
     <header class="nav container" id="nav">
       <div class="nav-bar">
-        <a class="brand" href="#top">Hammad Ashraf</a>
-        <nav aria-label="Sections">
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#experience">Experience</a>
-          <a href="#projects">Projects</a>
+        <a class="brand" href="index.html">Hammad Ashraf</a>
+        <nav aria-label="Pages">
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="experience.html">Experience</a>
+          <a href="projects.html">Projects</a>
         </nav>
         <a href="https://github.com/hammadashraf96" class="nav-gh" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
-        <a href="#contact" class="btn nav-cta">Contact</a>
+        <a href="contact.html" class="btn nav-cta">Contact</a>
       </div>
     </header>
   </div>
 
-  <main id="main">
+    <main id="main">
     <section class="hero container" id="top">
       <div class="hero-text">
         <h1>Hammad Ashraf</h1>
         <p class="lead">Test &amp; Validation Engineer. I bring up hardware, find the root cause when it fails, and write the automation that makes sure it doesn’t happen twice.</p>
         <div class="actions">
-          <a class="btn btn--primary" href="#projects">See my work</a>
-          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn btn--primary" href="projects.html">See my work</a>
+          <a class="btn" href="contact.html">Get in touch</a>
         </div>
       </div>
       <div class="scope" role="group" aria-label="Oscilloscope. Move the pointer across it to change the sine frequency.">
@@ -60,179 +65,6 @@
         </dl>
       </div>
     </section>
-
-    <section class="section container" id="about">
-      <h2>From the probe tip to the database</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>I’m a validation and test engineer with hands-on experience across hardware bring-up, PCBA test fixture design, root cause analysis and test automation.</p>
-          <p>My background spans <strong>ATE platforms</strong> (Advantest V93000 SOC/ASIC systems), <strong>flying probe</strong> (Acculogic FLS980Dxi), <strong>power electronics</strong> (inverters, DC-DC converters) and <strong>CAN bus integration</strong> on EV thermal management systems.</p>
-          <p>Outside work I build things that sit on a wrist and talk to an AI: ESP32-S3 and nRF52840 wearables, BLE sensor pipelines, and Claude-powered tools that automate the boring parts of my day.</p>
-        </div>
-        <dl class="spec" aria-label="Spec sheet">
-          <div><dt>Role</dt><dd>Test &amp; Validation Engineer</dd></div>
-          <div><dt>Current</dt><dd>Advantest, since May 2024</dd></div>
-          <div><dt>Platforms</dt><dd>V93000 ATE, Acculogic flying probe</dd></div>
-          <div><dt>Hardware</dt><dd>Power electronics, CAN, embedded</dd></div>
-          <div><dt>Code</dt><dd>Python, C++, SQL</dd></div>
-          <div><dt>Education</dt><dd>EE degree (power electronics)<br />MS Computer Science</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="band" id="skills">
-      <div class="container">
-        <h2>What I bring to a bench</h2>
-        <div class="channels">
-        <article class="channel" style="--c: var(--color-ch1)">
-          <svg class="wave" viewBox="0 0 120 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M0 20 C10 -4 20 -4 30 20 S50 44 60 20 S80 -4 90 20 S110 44 120 20" /></svg>
-          <h3>Test &amp; Validation</h3>
-          <ul><li>Advantest V93000 ATE</li><li>Flying probe (Acculogic)</li><li>PCBA test fixtures</li><li>Hardware bring-up</li><li>Root cause analysis, 5 Whys</li><li>FPY &amp; Pareto analysis</li><li>Oscilloscopes</li><li>Logic analyzers</li><li>Test documentation</li><li>TI UniFlash, MSP Flasher</li><li>PMBus, TI Fusion Digital Power</li><li>Device programmers (BK Pg4uw)</li><li>VNA data (METAS)</li></ul>
-        </article>
-        <article class="channel" style="--c: var(--color-ch2)">
-          <svg class="wave" viewBox="0 0 120 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M0 32H14V8H26V32H34V8H58V32H66V8H74V32H98V8H108V32H120" /></svg>
-          <h3>Hardware &amp; Embedded</h3>
-          <ul><li>Power electronics</li><li>Inverters, DC-DC</li><li>CAN bus</li><li>OpenECU M130</li><li>ESP32-S3</li><li>nRF52840</li><li>MSP430</li><li>Bluetooth Low Energy</li><li>Arduino, PlatformIO</li><li>KiCad</li><li>OpenSCAD enclosures</li></ul>
-        </article>
-        <article class="channel" style="--c: var(--color-ch3)">
-          <svg class="wave" viewBox="0 0 120 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M0 20H14C18 -10 22 -4 26 20S34 38 38 20S46 8 50 20S58 27 62 20S70 16 74 20H120" /></svg>
-          <h3>Software &amp; Automation</h3>
-          <ul><li>Python</li><li>C++</li><li>SQL / MySQL</li><li>FastAPI</li><li>Node.js</li><li>REST APIs, OAuth 2.0</li><li>Playwright</li><li>TypeScript, React</li><li>Java</li><li>MATLAB</li><li>LabVIEW</li></ul>
-        </article>
-        <article class="channel" style="--c: var(--color-ch4)">
-          <svg class="wave" viewBox="0 0 120 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M0 20H8L12 14L16 27L20 8L24 33L28 4L32 36L36 10L40 30L44 15L48 24L52 20H66L70 12L74 29L78 5L82 35L86 11L90 28L94 17L98 22L102 20H120" /></svg>
-          <h3>AI &amp; Tooling</h3>
-          <ul><li>Claude API, Claude Code</li><li>Voice assistants</li><li>Whisper, TTS</li><li>Remotion, ComfyUI</li><li>Microsoft Graph</li><li>Tailscale</li><li>Git, GitHub Actions</li><li>Docker</li><li>PuTTY, WinSCP</li><li>JIRA, Confluence</li><li>MongoDB</li></ul>
-        </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="experience">
-      <h2>Where I’ve done the work</h2>
-      <ol class="trail">
-        <li class="job">
-          <p class="when">May 2024 to present</p>
-          <div class="what"><h3>Test &amp; Validation Engineer</h3><p class="company">Advantest</p></div>
-          <ul>
-              <li>Debug, test and validate tester boards for <strong>V93000 SOC/ASIC ATE</strong> systems with oscilloscopes, logic analyzers and structured RCA, isolating faults at board and signal level before any rework.</li>
-              <li>Design and maintain PCBA-level test fixtures for the <strong>Acculogic FLS980Dxi</strong> flying prober and bench setups: pin mapping, probing strategy and fixture documentation.</li>
-              <li>Lead root cause investigations on flying-prober failures using 5 Whys to separate hardware from software faults.</li>
-              <li>Built Python automation that cut per-board test-report fixing from <strong>several minutes to seconds</strong>, plus a REST API file search across three networked machines.</li>
-              <li>Designed a <strong>SQL FPY / defect-tracking database</strong> that replaced a paper process, enabling real-time yield monitoring and Pareto analysis for quality, assembly and management.</li>
-              <li>Track defects and test status in JIRA and Confluence; report yield trends and corrective actions cross-functionally.</li>
-            </ul>
-        </li>
-        <li class="job">
-          <p class="when">Jun 2023 to Nov 2023</p>
-          <div class="what"><h3>Controls Engineer (Internship)</h3><p class="company">EV Thermal Flow Solutions</p></div>
-          <ul>
-              <li>Sole engineer on site: developed and validated circuit elements for a custom motor-driver module; ran component trade-offs for a low-voltage inverter and DC-DC stage in an EV thermal management system.</li>
-              <li>Debugged a live <strong>CAN bus</strong> failure by decoding raw frames on a logic analyzer and traced it to a baud-rate mismatch between transmitter and receiver.</li>
-              <li>Ported Python control logic to <strong>C++ on an OpenECU M130</strong> for better timing determinism; built Python/C++ harnesses for hardware I/O and firmware integration tests.</li>
-              <li>Validated CAN signal integrity and message timing across the full system and documented results against feature specs for design reviews.</li>
-            </ul>
-        </li>
-      </ol>
-    </section>
-
-    <section class="section container" id="projects">
-      <div class="split-head">
-        <h2>Things I’ve built</h2>
-        <p class="lead">Work tools that saved real hours, and side projects where hardware meets AI.</p>
-      </div>
-      <div class="filters" role="group" aria-label="Filter projects">
-        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" class="filter" data-filter="hardware" aria-pressed="false">Hardware</button>
-        <button type="button" class="filter" data-filter="automation" aria-pressed="false">Automation</button>
-        <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI</button>
-      </div>
-      <div class="sites">
-        <article class="project site" data-tags="automation ai">
-          <a class="shot" href="https://hammadashraf96.github.io/job-agent" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/job-agent.webp" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h3>Job Agent</h3><p class="status">Public</p></div>
-          <p class="p-body">Screens engineering job listings with Claude, tailors the resume and cover letter to each description, fills full ATS forms (Workday, Greenhouse, Lever and more) and tracks everything in SQLite.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Python</li><li>Playwright</li><li>Claude API</li><li>SQLite</li></ul><div class="links"><a href="https://hammadashraf96.github.io/job-agent" target="_blank" rel="noopener">Live page</a><a href="https://github.com/hammadashraf96/job-agent" target="_blank" rel="noopener">Code</a></div></div>
-        </article>
-        <article class="project site" data-tags="automation ai">
-          <a class="shot" href="https://hammadashraf96.github.io/autotube/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/autotube.webp" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h3>YouTube Explainer Pipeline</h3><p class="status">Active</p></div>
-          <p class="p-body">A local, checkpointed pipeline that goes from script to narration, animated scenes, render, QA and upload, on one laptop with an 8 GB GPU. No cloud generation and no paid APIs.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Remotion</li><li>Kokoro TTS</li><li>Whisper</li><li>ComfyUI</li><li>Claude Code</li></ul><div class="links"><a href="https://hammadashraf96.github.io/autotube/" target="_blank" rel="noopener">Project page</a></div></div>
-        </article>
-        <article class="project site" data-tags="ai">
-          <a class="shot" href="https://hammadashraf96.github.io/math-helper/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/math-helper.webp" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h3>Math Helper</h3><p class="status">Public</p></div>
-          <p class="p-body">Snap a photo of any math problem and get a step-by-step solution, with structured lessons, practice quizzes and a saved-problem library.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>OpenAI API</li></ul><div class="links"><a href="https://hammadashraf96.github.io/math-helper/" target="_blank" rel="noopener">Preview</a><a href="https://github.com/hammadashraf96/math-helper" target="_blank" rel="noopener">Code</a></div></div>
-        </article>
-        <article class="project site" data-tags="">
-          <a class="shot" href="https://hammadashraf96.github.io/english-test-practice/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/english-test-practice.webp" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h3>English Test Practice</h3><p class="status">Public</p></div>
-          <p class="p-body">A free practice site for every current English proficiency test question type. It has a full timed mock test covering all 13 question types, with an estimated 10 to 160 score and eight subscores, rubric grading with feedback on writing and speaking, and 674 grammar drills. It runs entirely in the browser with no backend, using the Web Speech API for the listening and speaking tasks.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>JavaScript</li><li>HTML/CSS</li><li>Web Speech API</li><li>GitHub Pages</li></ul><div class="links"><a href="https://hammadashraf96.github.io/english-test-practice/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/hammadashraf96/english-test-practice" target="_blank" rel="noopener">Code</a></div></div>
-        </article>
-      </div>
-      <div class="index">
-        <article class="project" data-tags="hardware ai">
-          
-          <div class="p-name"><h3>Jarvis Pendant</h3><p class="status">Prototype</p></div>
-          <p class="p-body">A touch-to-talk ESP32-S3 wearable that plans your day, buzzes reminders and keeps you on top of work email, with Claude as the brain. Custom firmware, a FastAPI backend and a 3D-printed enclosure.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>ESP32-S3</li><li>M5Stack</li><li>PlatformIO</li><li>FastAPI</li><li>Claude</li><li>OpenSCAD</li></ul></div>
-        </article>
-        <article class="project" data-tags="hardware">
-          
-          <div class="p-name"><h3>Human Snap Tracker</h3><p class="status">Prototype</p></div>
-          <p class="p-body">A personal biofeedback band. A Polar H10 streams heartbeats over BLE; when heart-rate variability drops while you sit still, you get one silent wrist buzz. One button teaches it which cues were right.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>nRF52840</li><li>ESP32-S3</li><li>BLE, Bleak</li><li>Python</li><li>HRV</li><li>Haptics</li></ul></div>
-        </article>
-        <article class="project" data-tags="automation">
-          
-          <div class="p-name"><h3>Test Report Automation</h3><p class="status">At work</p></div>
-          <p class="p-body">Engineers spent minutes per board hand-fixing formatted test reports. One Python script made it a single click, later extended with a REST API file search across three networked machines.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Python</li><li>REST API</li></ul></div>
-        </article>
-        <article class="project" data-tags="automation">
-          
-          <div class="p-name"><h3>FPY Failure Tracking DB</h3><p class="status">At work</p></div>
-          <p class="p-body">Replaced a paper tracking process with a SQL database capturing defect type, date code, rework and scrap cause per board, powering real-time first-pass-yield monitoring and Pareto analysis.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>SQL</li><li>Python</li><li>Pareto</li></ul></div>
-        </article>
-        <article class="project" data-tags="automation ai">
-          
-          <div class="p-name"><h3>Utter</h3><p class="status">Public</p></div>
-          <p class="p-body">Free push-to-talk dictation: hold a key, speak, and clean text is typed into any app. Whisper runs on-device, so audio never leaves the machine. A tray app for Windows, a Mac menu bar app and an iPhone keyboard, with optional Claude polish.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Python</li><li>faster-whisper</li><li>Swift</li><li>WhisperKit</li><li>Claude API</li></ul><div class="links"><a href="https://github.com/hammadashraf96/utter" target="_blank" rel="noopener">Code</a></div></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="band" id="contact">
-      <div class="container contact-wrap">
-        <div>
-          <h2>Send a signal</h2>
-          <p class="lead">Hiring, collaborating, or curious about a project? Drop a message and it lands straight in my inbox.</p>
-          <ul class="contact-links">
-            <li><a href="mailto:hammadashraf96@gmail.com">hammadashraf96@gmail.com</a></li>
-            <li><a href="https://github.com/hammadashraf96" target="_blank" rel="noopener">github.com/hammadashraf96</a></li>
-          </ul>
-          <div class="figure-line" id="dish"></div>
-        </div>
-        <form class="form" id="contact-form" novalidate>
-          <div class="row">
-            <label>Name<input name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Your name" /></label>
-            <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200" placeholder="you@company.com" /></label>
-          </div>
-          <label>Subject<input name="subject" type="text" required maxlength="150" placeholder="What's this about?" /></label>
-          <label>Message<textarea name="message" rows="6" required maxlength="5000" placeholder="Tell me a bit more"></textarea></label>
-          <input type="text" name="company_website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <div class="form-foot">
-            <button class="btn btn--primary" type="submit" id="send-btn">Send message</button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          </div>
-        </form>
-      </div>
-    </section>
   </main>
 
   <footer class="footer container">
@@ -240,6 +72,6 @@
     <p>Hand-built in HTML, CSS and JavaScript, no framework. Line drawing by <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">Hairline</a>.</p>
   </footer>
 
-  <script src="main.js?v=console1" defer></script>
+  <script src="main.js?v=pages1" defer></script>
 </body>
 </html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Hammad Ashraf</title>
+  <meta name="description" content="Hammad Ashraf, Test &amp; Validation Engineer: projects, with live sites and code." />
+  <meta name="author" content="Hammad Ashraf" />
+  <meta name="theme-color" content="#0c1013" />
+  <meta property="og:title" content="Hammad Ashraf, Test &amp; Validation Engineer" />
+  <meta property="og:description" content="Hardware bring-up, ATE platforms, flying probe and the automation that ties them together." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hammadashraf96.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=pages1" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="nav-wrap">
+    <header class="nav container" id="nav">
+      <div class="nav-bar">
+        <a class="brand" href="index.html">Hammad Ashraf</a>
+        <nav aria-label="Pages">
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="experience.html">Experience</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+        </nav>
+        <a href="https://github.com/hammadashraf96" class="nav-gh" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <a href="contact.html" class="btn nav-cta">Contact</a>
+      </div>
+    </header>
+  </div>
+
+    <main id="main">
+    <section class="page container">
+      <h1 class="title">Things I’ve built</h1>
+      <p class="lead">Work tools that saved real hours, and side projects where hardware meets AI. Pick one to open it.</p>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="hardware" aria-pressed="false">Hardware</button>
+        <button type="button" class="filter" data-filter="automation" aria-pressed="false">Automation</button>
+        <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI</button>
+      </div>
+      <div class="projects side" data-pick="Projects">
+        <article class="project" id="job-agent" data-name="Job Agent" data-tags="automation ai">
+          <a class="shot" href="https://hammadashraf96.github.io/job-agent" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/job-agent.webp" alt="" width="1200" height="750" /></a>
+          <div class="p-name"><h2 class="sub">Job Agent</h2><p class="status">Public</p></div>
+          <p class="p-body">Screens engineering job listings with Claude, tailors the resume and cover letter to each description, fills full ATS forms (Workday, Greenhouse, Lever and more) and tracks everything in SQLite.</p>
+          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Python</li><li>Playwright</li><li>Claude API</li><li>SQLite</li></ul><div class="links"><a href="https://hammadashraf96.github.io/job-agent" target="_blank" rel="noopener">Live page</a><a href="https://github.com/hammadashraf96/job-agent" target="_blank" rel="noopener">Code</a></div></div>
+        </article>
+        <article class="project" id="youtube-explainer-pipeline" data-name="YouTube Explainer Pipeline" data-tags="automation ai">
+          <a class="shot" href="https://hammadashraf96.github.io/autotube/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/autotube.webp" alt="" width="1200" height="750" /></a>
+          <div class="p-name"><h2 class="sub">YouTube Explainer Pipeline</h2><p class="status">Active</p></div>
+          <p class="p-body">A local, checkpointed pipeline that goes from script to narration, animated scenes, render, QA and upload, on one laptop with an 8 GB GPU. No cloud generation and no paid APIs.</p>
+          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Remotion</li><li>Kokoro TTS</li><li>Whisper</li><li>ComfyUI</li><li>Claude Code</li></ul><div class="links"><a href="https://hammadashraf96.github.io/autotube/" target="_blank" rel="noopener">Project page</a></div></div>
+        </article>
+        <article class="project" id="math-helper" data-name="Math Helper" data-tags="ai">
+          <a class="shot" href="https://hammadashraf96.github.io/math-helper/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/math-helper.webp" alt="" width="1200" height="750" /></a>
+          <div class="p-name"><h2 class="sub">Math Helper</h2><p class="status">Public</p></div>
+          <p class="p-body">Snap a photo of any math problem and get a step-by-step solution, with structured lessons, practice quizzes and a saved-problem library.</p>
+          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>OpenAI API</li></ul><div class="links"><a href="https://hammadashraf96.github.io/math-helper/" target="_blank" rel="noopener">Preview</a><a href="https://github.com/hammadashraf96/math-helper" target="_blank" rel="noopener">Code</a></div></div>
+        </article>
+        <article class="project" id="english-test-practice" data-name="English Test Practice" data-tags="">
+          <a class="shot" href="https://hammadashraf96.github.io/english-test-practice/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/english-test-practice.webp" alt="" width="1200" height="750" /></a>
+          <div class="p-name"><h2 class="sub">English Test Practice</h2><p class="status">Public</p></div>
+          <p class="p-body">A free practice site for every current English proficiency test question type. It has a full timed mock test covering all 13 question types, with an estimated 10 to 160 score and eight subscores, rubric grading with feedback on writing and speaking, and 674 grammar drills. It runs entirely in the browser with no backend, using the Web Speech API for the listening and speaking tasks.</p>
+          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>JavaScript</li><li>HTML/CSS</li><li>Web Speech API</li><li>GitHub Pages</li></ul><div class="links"><a href="https://hammadashraf96.github.io/english-test-practice/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/hammadashraf96/english-test-practice" target="_blank" rel="noopener">Code</a></div></div>
+        </article>
+        <article class="project" id="jarvis-pendant" data-name="Jarvis Pendant" data-tags="hardware ai">
+          
+          <div class="p-name"><h2 class="sub">Jarvis Pendant</h2><p class="status">Prototype</p></div>
+          <p class="p-body">A touch-to-talk ESP32-S3 wearable that plans your day, buzzes reminders and keeps you on top of work email, with Claude as the brain. Custom firmware, a FastAPI backend and a 3D-printed enclosure.</p>
+          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>ESP32-S3</li><li>M5Stack</li><li>PlatformIO</li><li>FastAPI</li><li>Claude</li><li>OpenSCAD</li></ul></div>
+        </article>
+        <article class="project" id="human-snap-tracker" data-name="Human Snap Tracker" data-tags="hardware">
+          
+          <div class="p-name"><h2 class="sub">Human Snap Tracker</h2><p class="status">Prototype</p></div>
+          <p class="p-body">A personal biofeedback band. A Polar H10 streams heartbeats over BLE; when heart-rate variability drops while you sit still, you get one silent wrist buzz. One button teaches it which cues were right.</p>
+          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>nRF52840</li><li>ESP32-S3</li><li>BLE, Bleak</li><li>Python</li><li>HRV</li><li>Haptics</li></ul></div>
+        </article>
+        <article class="project" id="test-report-automation" data-name="Test Report Automation" data-tags="automation">
+          
+          <div class="p-name"><h2 class="sub">Test Report Automation</h2><p class="status">At work</p></div>
+          <p class="p-body">Engineers spent minutes per board hand-fixing formatted test reports. One Python script made it a single click, later extended with a REST API file search across three networked machines.</p>
+          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Python</li><li>REST API</li></ul></div>
+        </article>
+        <article class="project" id="fpy-failure-tracking-db" data-name="FPY Failure Tracking DB" data-tags="automation">
+          
+          <div class="p-name"><h2 class="sub">FPY Failure Tracking DB</h2><p class="status">At work</p></div>
+          <p class="p-body">Replaced a paper tracking process with a SQL database capturing defect type, date code, rework and scrap cause per board, powering real-time first-pass-yield monitoring and Pareto analysis.</p>
+          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>SQL</li><li>Python</li><li>Pareto</li></ul></div>
+        </article>
+        <article class="project" id="utter" data-name="Utter" data-tags="automation ai">
+          
+          <div class="p-name"><h2 class="sub">Utter</h2><p class="status">Public</p></div>
+          <p class="p-body">Free push-to-talk dictation: hold a key, speak, and clean text is typed into any app. Whisper runs on-device, so audio never leaves the machine. A tray app for Windows, a Mac menu bar app and an iPhone keyboard, with optional Claude polish.</p>
+          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Python</li><li>faster-whisper</li><li>Swift</li><li>WhisperKit</li><li>Claude API</li></ul><div class="links"><a href="https://github.com/hammadashraf96/utter" target="_blank" rel="noopener">Code</a></div></div>
+        </article>
+      </div>
+      <p class="next"><a class="btn" href="contact.html">Next: Contact</a></p>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year">2026</span> Hammad Ashraf</p>
+    <p>Hand-built in HTML, CSS and JavaScript, no framework. Line drawing by <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">Hairline</a>.</p>
+  </footer>
+
+  <script src="pick.js?v=1"></script>
+  <script src="main.js?v=pages1" defer></script>
+</body>
+</html>

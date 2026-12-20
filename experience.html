@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experience | Hammad Ashraf</title>
+  <meta name="description" content="Hammad Ashraf, Test &amp; Validation Engineer: work at Advantest and EV Thermal Flow Solutions." />
+  <meta name="author" content="Hammad Ashraf" />
+  <meta name="theme-color" content="#0c1013" />
+  <meta property="og:title" content="Hammad Ashraf, Test &amp; Validation Engineer" />
+  <meta property="og:description" content="Hardware bring-up, ATE platforms, flying probe and the automation that ties them together." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hammadashraf96.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=pages1" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="nav-wrap">
+    <header class="nav container" id="nav">
+      <div class="nav-bar">
+        <a class="brand" href="index.html">Hammad Ashraf</a>
+        <nav aria-label="Pages">
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="experience.html" aria-current="page">Experience</a>
+          <a href="projects.html">Projects</a>
+        </nav>
+        <a href="https://github.com/hammadashraf96" class="nav-gh" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <a href="contact.html" class="btn nav-cta">Contact</a>
+      </div>
+    </header>
+  </div>
+
+    <main id="main">
+    <section class="page container">
+      <h1 class="title">Where I’ve done the work</h1>
+      <div class="side" data-pick="Jobs">
+        <article class="job" id="advantest" data-name="Advantest">
+          <p class="when">May 2024 to present</p>
+          <div class="what"><h2 class="sub">Test &amp; Validation Engineer</h2><p class="company">Advantest</p></div>
+          <ul>
+              <li>Debug, test and validate tester boards for <strong>V93000 SOC/ASIC ATE</strong> systems with oscilloscopes, logic analyzers and structured RCA, isolating faults at board and signal level before any rework.</li>
+              <li>Design and maintain PCBA-level test fixtures for the <strong>Acculogic FLS980Dxi</strong> flying prober and bench setups: pin mapping, probing strategy and fixture documentation.</li>
+              <li>Lead root cause investigations on flying-prober failures using 5 Whys to separate hardware from software faults.</li>
+              <li>Built Python automation that cut per-board test-report fixing from <strong>several minutes to seconds</strong>, plus a REST API file search across three networked machines.</li>
+              <li>Designed a <strong>SQL FPY / defect-tracking database</strong> that replaced a paper process, enabling real-time yield monitoring and Pareto analysis for quality, assembly and management.</li>
+              <li>Track defects and test status in JIRA and Confluence; report yield trends and corrective actions cross-functionally.</li>
+            </ul>
+        </article>
+        <article class="job" id="ev-thermal" data-name="EV Thermal Flow Solutions">
+          <p class="when">Jun 2023 to Nov 2023</p>
+          <div class="what"><h2 class="sub">Controls Engineer (Internship)</h2><p class="company">EV Thermal Flow Solutions</p></div>
+          <ul>
+              <li>Sole engineer on site: developed and validated circuit elements for a custom motor-driver module; ran component trade-offs for a low-voltage inverter and DC-DC stage in an EV thermal management system.</li>
+              <li>Debugged a live <strong>CAN bus</strong> failure by decoding raw frames on a logic analyzer and traced it to a baud-rate mismatch between transmitter and receiver.</li>
+              <li>Ported Python control logic to <strong>C++ on an OpenECU M130</strong> for better timing determinism; built Python/C++ harnesses for hardware I/O and firmware integration tests.</li>
+              <li>Validated CAN signal integrity and message timing across the full system and documented results against feature specs for design reviews.</li>
+            </ul>
+        </article>
+      </div>
+      <p class="next"><a class="btn" href="projects.html">Next: Projects</a></p>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year">2026</span> Hammad Ashraf</p>
+    <p>Hand-built in HTML, CSS and JavaScript, no framework. Line drawing by <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">Hairline</a>.</p>
+  </footer>
+
+  <script src="pick.js?v=1"></script>
+  <script src="main.js?v=pages1" defer></script>
+</body>
+</html>

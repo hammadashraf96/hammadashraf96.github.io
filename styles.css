@@ -186,8 +186,9 @@ strong { font-weight: 500; color: var(--color-ink); }
   #scope { height: 300px; }
 }
 @media (max-width: 47rem) {
-  .nav-bar nav { display: none; }
-  .nav-gh { margin-left: auto; }
+  .nav-bar { flex-wrap: wrap; } .nav-gh { margin-left: auto; } .brand { border-right: 0; min-height: 52px; }
+  .nav-bar nav { order: 9; flex: 1 0 100%; justify-content: space-between; padding: 0 var(--space-xs); border-top: 1px solid var(--color-rule); }
+  .nav-bar nav a { min-height: 44px; padding: 0 var(--space-xs); }
   .sites { grid-template-columns: minmax(0, 1fr); }
   .channel { padding: var(--space-lg) var(--space-md); }
 }
@@ -203,3 +204,44 @@ strong { font-weight: 500; color: var(--color-ink); }
 @media (max-width: 23rem) {
   .brand { padding-inline: var(--space-sm); } .nav-gh { padding-inline: var(--space-sm); } .nav-bar .nav-cta { padding-inline: var(--space-sm); }
 }
+
+/* Pages: one per tab, each about a screen tall */
+@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+body { display: flex; flex-direction: column; min-height: 100svh; }
+main { flex: 1 0 auto; width: 100%; }
+.page { padding-block: var(--space-2xl); }
+h1.title { max-width: none; margin-bottom: var(--space-md); font-size: clamp(2rem, 3vw + 1rem, 3.5rem); }
+.page > .lead { max-width: 60ch; }
+.sub { font-size: var(--text-2xl); line-height: 1.15; }
+.next { margin-top: var(--space-xl); }
+
+/* Pickers: choose one, see one */
+[data-pick] { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); margin-top: var(--space-xl); }
+[data-pick] > [hidden] { display: none; }
+.pick-tabs { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.pick-tabs button { min-height: 44px; padding: var(--space-xs) var(--space-md); font-size: var(--text-sm); text-align: left; cursor: pointer; }
+.pick-tabs button[hidden] { display: none; }
+@media (min-width: 60.01rem) {
+  .side.picked { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-2xl); align-items: start; }
+  .side > .pick-tabs { flex-direction: column; gap: 0; }
+  .side > .pick-tabs button { min-height: 52px; font-size: var(--text-md); }
+}
+
+.nav-wrap { view-transition-name: nav; }
+.nav-bar nav a[aria-current] { color: var(--color-accent); box-shadow: inset 0 -2px var(--color-accent); }
+.nav-bar .nav-cta[aria-current] { border-color: var(--color-accent); color: var(--color-accent); }
+.page { padding-top: var(--space-xl); }
+.pick-tabs button { border: 1px solid var(--color-rule); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-muted); font-weight: 500; transition: color var(--dur-short) var(--ease-out); }
+.pick-tabs button:hover { color: var(--color-ink); background: var(--color-rule); } .pick-tabs button:active { background: var(--color-paper-3); }
+.pick-tabs button[aria-selected="true"] { border-color: var(--color-cool); background: var(--color-cool-soft); color: var(--color-cool); }
+.page .filters { margin: var(--space-lg) 0 0; }
+.about-grid { margin-top: var(--space-xl); } .about-text[data-pick] { margin-top: 0; align-content: start; min-height: 16rem; }
+.channels { border: 0; background: none; border-radius: 0; }
+.channels .channel { display: block; border: 1px solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-paper-2); }
+.channel .wave { width: 100%; height: 120px; margin-bottom: var(--space-lg); } .wave path { stroke-width: .6; stroke-dasharray: 1; animation: draw 900ms var(--ease-out) both; }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.channel ul { margin-top: var(--space-lg); }
+.page .job { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); padding: 0; } .job::before { display: none; } .job ul { margin-top: var(--space-md); }
+.project .p-name { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); } .project .p-body { margin-block: var(--space-sm) var(--space-md); max-width: 62ch; }
+.project .shot { margin-bottom: var(--space-lg); } .project .shot img { aspect-ratio: 16 / 9; } .project .links { margin-top: var(--space-sm); }
+@media (min-width: 60.01rem) { .side > .pick-tabs { gap: var(--space-2xs); } }
