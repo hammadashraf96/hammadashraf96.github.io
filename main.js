@@ -204,7 +204,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   if (dishEl) new IntersectionObserver(async ([e], io) => {
     if (!e.isIntersecting) return;
     io.disconnect();
-    try { (await import("./vendor/drawings-contact.js?v=1")).transmitter(dishEl, { theme: "dark", label: "A telegraph key wired to a radio mast: press it, and the signal goes out." }); }
+    try { (await import("./vendor/drawings-contact.js?v=2")).transmitter(dishEl, { theme: "dark", label: "A telegraph key wired to a radio mast: press it, and the signal goes out." }); }
     catch { dishEl.remove(); }
   }, { rootMargin: "300px" }).observe(dishEl);
 
