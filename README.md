@@ -26,4 +26,8 @@ Until those are filled in, the form opens the visitor's email app with the same 
 
 ## Site design
 
-The page in `index.html` and `styles.css` uses a theme adapted from Console in [Hallmark](https://github.com/Nutlope/hallmark) (MIT) and a token scale after [Astryx](https://github.com/meta/astryx) (MIT). The line drawing is [Hairline](https://github.com/lucasmarkes/hairline) (MIT, license in `vendor/`). Fonts are self-hosted (SIL Open Font License). The project list takes its structure from [Project Index](https://21st.dev/@ssychui/components/project-index) on 21st.dev.
+The page in `index.html` and `styles.css` uses a theme adapted from Console in [Hallmark](https://github.com/Nutlope/hallmark) (MIT) and a token scale after [Astryx](https://github.com/meta/astryx) (MIT). The line drawing is this site's own, drawn on the engine of [Hairline](https://github.com/lucasmarkes/hairline) (MIT, license in `vendor/`); see Drawings below. Fonts are self-hosted (SIL Open Font License). The project list takes its structure from [Project Index](https://21st.dev/@ssychui/components/project-index) on 21st.dev.
+
+## Drawings
+
+The line drawings in `vendor/drawings-contact.js` were made for this site. They are not covered by this repository's license: (c) 2026 Hammad Ashraf, all rights reserved. They are drawn on the core of [Hairline](https://github.com/lucasmarkes/hairline) by Lucas Marques, which is MIT licensed (see `vendor/hairline.LICENSE`).
