@@ -199,12 +199,12 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
     if (projects.some((p) => !p.hidden && tabOf(p).hidden)) tabOf(projects.find((p) => !tabOf(p).hidden)).click();
   }));
 
-  // The dish is on the contact page only
+  // The transmitter drawing is on the contact page only
   const dishEl = document.getElementById("dish");
   if (dishEl) new IntersectionObserver(async ([e], io) => {
     if (!e.isIntersecting) return;
     io.disconnect();
-    try { (await import("./vendor/hairline-dish.js")).dish(dishEl, { theme: "dark", label: "A dish antenna that turns toward the pointer." }); }
+    try { (await import("./vendor/drawings-contact.js?v=1")).transmitter(dishEl, { theme: "dark", label: "A telegraph key wired to a radio mast: press it, and the signal goes out." }); }
     catch { dishEl.remove(); }
   }, { rootMargin: "300px" }).observe(dishEl);
 
