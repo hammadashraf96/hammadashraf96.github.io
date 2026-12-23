@@ -245,3 +245,7 @@ h1.title { max-width: none; margin-bottom: var(--space-md); font-size: clamp(2re
 .project .p-name { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); } .project .p-body { margin-block: var(--space-sm) var(--space-md); max-width: 62ch; }
 .project .shot { margin-bottom: var(--space-lg); } .project .shot img { aspect-ratio: 16 / 9; } .project .links { margin-top: var(--space-sm); }
 @media (min-width: 60.01rem) { .side > .pick-tabs { gap: var(--space-2xs); } }
+
+/* Copy the email address */
+.copy-btn { margin-left: var(--space-xs); min-height: 32px; padding: 0 var(--space-sm); border: 1px solid var(--color-rule-2); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-muted); font-size: var(--text-xs); cursor: pointer; transition: color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.copy-btn:hover { color: var(--color-ink); background: var(--color-rule); }
