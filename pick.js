@@ -12,9 +12,7 @@ function pick(box) {
     const b = document.createElement("button");
     b.type = "button";
     b.id = `${item.id}-tab`;
-    const cells = item.dataset.name.split("|");
-    if (cells.length > 1) b.setAttribute("aria-label", cells.join(", ")), cells.forEach((c) => { const s = document.createElement("span"); s.textContent = c; b.append(s); });
-    else b.textContent = item.dataset.name;
+    b.textContent = item.dataset.name;
     b.setAttribute("role", "tab");
     b.setAttribute("aria-controls", item.id);
     item.setAttribute("role", "tabpanel");
