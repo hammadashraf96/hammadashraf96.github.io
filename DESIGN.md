@@ -6,10 +6,10 @@ colors:
   diazo-deep: "#1c2030"
   diazo-mid: "#4a5699"
   diazo-tint: "#c9cde3"
-  diazo-wash: "#e6e8ef"
+  diazo-wash: "#d9dce4"
   red-pencil: "#b52d25"
-  sheet: "#f3f4f1"
-  desk: "#d9ddd6"
+  sheet: "#e7e8df"
+  desk: "#b8bdb1"
   trace-pale: "#8a92c8"
   trace-mid: "#5f6ab3"
 typography:
@@ -144,21 +144,21 @@ The site refuses the developer-portfolio default: no dark hero, no gradient, no 
 
 ## Colors
 
-One diazo blue printed at five densities on a cool off-white sheet, with a single red pencil reserved for markup.
+One diazo blue printed at five densities on a toned drafting-paper sheet, with a single red pencil reserved for markup.
 
 ### Primary
 - **Diazo Blue** (#2b3a8c): the print ink. Hairlines, borders, links, tab and button text, zone numbers, the filled primary action cell.
 - **Diazo Deep** (#1c2030): body text and headings, and the hover fill of the primary button.
 - **Diazo Mid** (#4a5699): secondary text: title-block cell labels, captions, sheet numbers in the tabs, placeholders, status text.
 - **Diazo Tint** (#c9cde3): the light rule between rows inside a schedule, list or table.
-- **Diazo Wash** (#e6e8ef): hover ground on tabs, ruled buttons and picker rows. Never a resting fill.
+- **Diazo Wash** (#d9dce4): hover ground on tabs, ruled buttons and picker rows. Never a resting fill.
 
 ### Secondary
 - **Red Pencil** (#b52d25): markup only. Live scope readings and dimension lines, the current sheet tab and its underline marker, the selected picker row, the active filter, focus rings, invalid fields, error status, hover text on ruled controls. The direction contract named #c8342b; the build darkened it to #b52d25, and the build is the record.
 
 ### Neutral
-- **Sheet** (#f3f4f1): the printed sheet, body background, and text on filled blue cells.
-- **Desk** (#d9ddd6): the surface the sheet lies on, visible in the frame around the border; also the browser theme colour.
+- **Sheet** (#e7e8df): the printed sheet, body background, and text on filled blue cells.
+- **Desk** (#b8bdb1): the surface the sheet lies on, visible in the frame around the border; also the browser theme colour.
 
 ### Scope traces
 - **Trace Pale** (#8a92c8) and **Trace Mid** (#5f6ab3): the CAN bus and Voice channels on the oscilloscope, beside Diazo Blue (Sine) and Diazo Deep (Ring-down). Trace colours only; never text.
@@ -257,7 +257,7 @@ A figure caption opens with the detail's name ("Detail A") in Barlow Condensed 7
 ### Don't:
 - **Don't** round a corner or add a drop shadow; a `box-shadow` may only be an inset or 1px state stroke with no blur.
 - **Don't** add a third ink, a gradient, or a dark section; the print is two inks on one sheet.
-- **Don't** fill a cell with Diazo Blue unless it is the one primary action, and don't leave Diazo Wash (#e6e8ef) as a resting background.
+- **Don't** fill a cell with Diazo Blue unless it is the one primary action, and don't leave Diazo Wash (#d9dce4) as a resting background.
 - **Don't** use red pencil as decoration or for a heading.
 - **Don't** put a small uppercase label above a heading as a kicker; a Label names a drawing block (General Notes, Revisions), it does not introduce a headline.
 - **Don't** arrange projects as a card grid; they are picked from a ruled schedule.

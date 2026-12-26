@@ -67,7 +67,7 @@
       "diazo-wash": {
         "role": "primary",
         "displayName": "Diazo Wash",
-        "canonical": "#e6e8ef",
+        "canonical": "#d9dce4",
         "tonalRamp": [
           "#21232b",
           "#363c54",
@@ -97,7 +97,7 @@
       "sheet": {
         "role": "neutral",
         "displayName": "Sheet",
-        "canonical": "#f3f4f1",
+        "canonical": "#e7e8df",
         "tonalRamp": [
           "#272923",
           "#484d3d",
@@ -112,7 +112,7 @@
       "desk": {
         "role": "neutral",
         "displayName": "Desk",
-        "canonical": "#d9ddd6",
+        "canonical": "#b8bdb1",
         "tonalRamp": [
           "#262824",
           "#444b3e",
@@ -261,7 +261,7 @@
       "refersTo": "button-primary",
       "description": "The one filled action in a view.",
       "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Contact</a>",
-      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid var(--blue);border-radius:0;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;letter-spacing:.1em;text-decoration:none;transition:background-color 200ms cubic-bezier(.16,1,.3,1),color 200ms cubic-bezier(.16,1,.3,1)}.ds-btn-primary{background:var(--blue);color:var(--sheet)}.ds-btn-primary:hover{background:var(--blue-deep)}.ds-btn:focus-visible{outline:2px solid var(--mark);outline-offset:2px}.ds-btn:active{transform:scale(.97)}"
+      "css": ":root{--sheet:#e7e8df;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#d9dce4;--mark:#b52d25}.ds-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid var(--blue);border-radius:0;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;letter-spacing:.1em;text-decoration:none;transition:background-color 200ms cubic-bezier(.16,1,.3,1),color 200ms cubic-bezier(.16,1,.3,1)}.ds-btn-primary{background:var(--blue);color:var(--sheet)}.ds-btn-primary:hover{background:var(--blue-deep)}.ds-btn:focus-visible{outline:2px solid var(--mark);outline-offset:2px}.ds-btn:active{transform:scale(.97)}"
     },
     {
       "name": "Ruled Button",
@@ -269,7 +269,7 @@
       "refersTo": "button-ruled",
       "description": "Secondary action drawn as a ruled cell.",
       "html": "<button class=\"ds-btn-ruled\" type=\"button\">Copy</button>",
-      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-btn-ruled{min-height:48px;padding:0 24px;border:1px solid var(--blue);border-radius:0;background:transparent;color:var(--blue);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;letter-spacing:.1em;cursor:pointer}.ds-btn-ruled:hover{background:var(--blue-wash);color:var(--mark)}.ds-btn-ruled:focus-visible{outline:2px solid var(--mark);outline-offset:2px}.ds-btn-ruled:active{transform:scale(.97)}"
+      "css": ":root{--sheet:#e7e8df;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#d9dce4;--mark:#b52d25}.ds-btn-ruled{min-height:48px;padding:0 24px;border:1px solid var(--blue);border-radius:0;background:transparent;color:var(--blue);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;letter-spacing:.1em;cursor:pointer}.ds-btn-ruled:hover{background:var(--blue-wash);color:var(--mark)}.ds-btn-ruled:focus-visible{outline:2px solid var(--mark);outline-offset:2px}.ds-btn-ruled:active{transform:scale(.97)}"
     },
     {
       "name": "Sheet Index",
@@ -277,7 +277,7 @@
       "refersTo": "sheet-tab",
       "description": "Page tabs as a drawing set's sheet index, current sheet in red pencil.",
       "html": "<nav class=\"ds-index\"><a href=\"#\" aria-current=\"page\"><small>SH 1</small>Home</a><a href=\"#\"><small>SH 2</small>About</a><a href=\"#\"><small>SH 3</small>Skills</a></nav>",
-      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-index{display:flex;border:1px solid var(--blue);background:var(--sheet)}.ds-index a{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:6px 20px;border-right:1px solid var(--blue);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;line-height:1.1;letter-spacing:.08em;text-decoration:none;color:var(--blue)}.ds-index a:last-child{border-right:0}.ds-index small{font-size:.6875rem;font-weight:400;letter-spacing:.12em;color:var(--blue-mid)}.ds-index a:hover{color:var(--mark);background:var(--blue-wash)}.ds-index a[aria-current=page],.ds-index a[aria-current=page] small{color:var(--mark)}.ds-index a[aria-current=page]::after{content:'';position:absolute;left:14px;right:14px;bottom:6px;height:2px;background:var(--mark)}.ds-index a:focus-visible{outline:2px solid var(--mark);outline-offset:-4px}"
+      "css": ":root{--sheet:#e7e8df;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#d9dce4;--mark:#b52d25}.ds-index{display:flex;border:1px solid var(--blue);background:var(--sheet)}.ds-index a{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:6px 20px;border-right:1px solid var(--blue);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;line-height:1.1;letter-spacing:.08em;text-decoration:none;color:var(--blue)}.ds-index a:last-child{border-right:0}.ds-index small{font-size:.6875rem;font-weight:400;letter-spacing:.12em;color:var(--blue-mid)}.ds-index a:hover{color:var(--mark);background:var(--blue-wash)}.ds-index a[aria-current=page],.ds-index a[aria-current=page] small{color:var(--mark)}.ds-index a[aria-current=page]::after{content:'';position:absolute;left:14px;right:14px;bottom:6px;height:2px;background:var(--mark)}.ds-index a:focus-visible{outline:2px solid var(--mark);outline-offset:-4px}"
     },
     {
       "name": "Title Block",
@@ -285,7 +285,7 @@
       "refersTo": "title-block-cta",
       "description": "Ruled title block that ends every sheet, with the filled Contact cell.",
       "html": "<div class=\"ds-tb\"><p class=\"ds-tb-name\"><span>Drawn by</span>Hammad Ashraf</p><p><span>Sheet</span>1 of 6</p><p><span>Title</span>Test &amp; Validation Engineer</p><p><span>Current</span>Advantest, since 2024</p><a class=\"ds-tb-cta\" href=\"#\">Contact</a></div>",
-      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-tb{display:grid;grid-template-columns:1.3fr 1fr .8fr;max-width:680px;border-top:1px solid var(--blue);border-left:1px solid var(--blue);background:var(--sheet);font-family:Barlow,system-ui,sans-serif;color:var(--blue-deep)}.ds-tb>*{margin:0;padding:8px 14px;border-right:1px solid var(--blue);border-bottom:1px solid var(--blue);font-size:.9375rem;line-height:1.3}.ds-tb span{display:block;margin-bottom:2px;font:400 .6875rem/1.2 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-mid)}.ds-tb-name{grid-column:span 2;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1.625rem!important;letter-spacing:.04em}.ds-tb-cta{display:flex;align-items:center;justify-content:center;background:var(--blue);color:var(--sheet);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1.125rem;letter-spacing:.12em;text-decoration:none;transition:background-color 200ms}.ds-tb-cta:hover{background:var(--mark)}.ds-tb-cta:focus-visible{outline:2px solid var(--mark);outline-offset:2px}"
+      "css": ":root{--sheet:#e7e8df;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#d9dce4;--mark:#b52d25}.ds-tb{display:grid;grid-template-columns:1.3fr 1fr .8fr;max-width:680px;border-top:1px solid var(--blue);border-left:1px solid var(--blue);background:var(--sheet);font-family:Barlow,system-ui,sans-serif;color:var(--blue-deep)}.ds-tb>*{margin:0;padding:8px 14px;border-right:1px solid var(--blue);border-bottom:1px solid var(--blue);font-size:.9375rem;line-height:1.3}.ds-tb span{display:block;margin-bottom:2px;font:400 .6875rem/1.2 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-mid)}.ds-tb-name{grid-column:span 2;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1.625rem!important;letter-spacing:.04em}.ds-tb-cta{display:flex;align-items:center;justify-content:center;background:var(--blue);color:var(--sheet);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1.125rem;letter-spacing:.12em;text-decoration:none;transition:background-color 200ms}.ds-tb-cta:hover{background:var(--mark)}.ds-tb-cta:focus-visible{outline:2px solid var(--mark);outline-offset:2px}"
     },
     {
       "name": "Picker Schedule",
@@ -293,7 +293,7 @@
       "refersTo": "picker-row",
       "description": "Choices as an overlapped ruled schedule; the chosen row boxed in red pencil.",
       "html": "<div class=\"ds-pick\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Job Agent</button><button role=\"tab\" aria-selected=\"false\">Utter</button><button role=\"tab\" aria-selected=\"false\">RF Test Lab</button></div>",
-      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-pick{display:flex;flex-direction:column;padding:1px 0 0 1px;max-width:320px}.ds-pick button{min-height:48px;margin:-1px 0 0 -1px;padding:8px 16px;border:1px solid var(--blue);border-radius:0;background:none;color:var(--blue);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;letter-spacing:.06em;text-align:left;cursor:pointer}.ds-pick button:hover{background:var(--blue-wash);color:var(--blue-deep)}.ds-pick button[aria-selected=true]{color:var(--mark);background:var(--sheet);box-shadow:inset 0 0 0 2px var(--mark)}.ds-pick button:focus-visible{outline:2px solid var(--mark);outline-offset:-5px}"
+      "css": ":root{--sheet:#e7e8df;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#d9dce4;--mark:#b52d25}.ds-pick{display:flex;flex-direction:column;padding:1px 0 0 1px;max-width:320px}.ds-pick button{min-height:48px;margin:-1px 0 0 -1px;padding:8px 16px;border:1px solid var(--blue);border-radius:0;background:none;color:var(--blue);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;letter-spacing:.06em;text-align:left;cursor:pointer}.ds-pick button:hover{background:var(--blue-wash);color:var(--blue-deep)}.ds-pick button[aria-selected=true]{color:var(--mark);background:var(--sheet);box-shadow:inset 0 0 0 2px var(--mark)}.ds-pick button:focus-visible{outline:2px solid var(--mark);outline-offset:-5px}"
     },
     {
       "name": "Scope Readings",
@@ -301,7 +301,7 @@
       "refersTo": "scope-reading",
       "description": "Ruled table of live measurements under Detail A.",
       "html": "<dl class=\"ds-read\"><div><dt>Sine frequency</dt><dd>81.1 Hz</dd></div><div><dt>Peak to peak</dt><dd>2.30 V</dd></div><div><dt>Time base</dt><dd>5.00 ms/div</dd></div></dl>",
-      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;border:1px solid var(--blue);background:var(--sheet)}.ds-read div{padding:8px 14px}.ds-read div+div{border-left:1px solid var(--blue)}.ds-read dt{font:400 .6875rem/1.2 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-mid)}.ds-read dd{margin:2px 0 0;font:700 1.375rem/1.1 'Barlow Condensed',sans-serif;color:var(--mark);font-variant-numeric:tabular-nums;white-space:nowrap}"
+      "css": ":root{--sheet:#e7e8df;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#d9dce4;--mark:#b52d25}.ds-read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;border:1px solid var(--blue);background:var(--sheet)}.ds-read div{padding:8px 14px}.ds-read div+div{border-left:1px solid var(--blue)}.ds-read dt{font:400 .6875rem/1.2 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-mid)}.ds-read dd{margin:2px 0 0;font:700 1.375rem/1.1 'Barlow Condensed',sans-serif;color:var(--mark);font-variant-numeric:tabular-nums;white-space:nowrap}"
     },
     {
       "name": "Text Input",
@@ -309,14 +309,14 @@
       "refersTo": "form-input",
       "description": "A line to write on; the rule turns red pencil on focus or error.",
       "html": "<label class=\"ds-field\">Your email<input type=\"email\" placeholder=\"you@company.com\"></label>",
-      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-field{display:grid;gap:6px;max-width:360px;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:.8125rem;letter-spacing:.14em;color:var(--blue)}.ds-field input{min-height:48px;padding:10px 2px;border:0;border-bottom:1px solid var(--blue);border-radius:0;background:transparent;color:var(--blue-deep);font:400 1.0625rem Barlow,system-ui,sans-serif;letter-spacing:0;text-transform:none}.ds-field input::placeholder{color:var(--blue-mid);opacity:1}.ds-field input:focus{outline:none;border-color:var(--mark);box-shadow:0 1px 0 var(--mark)}"
+      "css": ":root{--sheet:#e7e8df;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#d9dce4;--mark:#b52d25}.ds-field{display:grid;gap:6px;max-width:360px;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:.8125rem;letter-spacing:.14em;color:var(--blue)}.ds-field input{min-height:48px;padding:10px 2px;border:0;border-bottom:1px solid var(--blue);border-radius:0;background:transparent;color:var(--blue-deep);font:400 1.0625rem Barlow,system-ui,sans-serif;letter-spacing:0;text-transform:none}.ds-field input::placeholder{color:var(--blue-mid);opacity:1}.ds-field input:focus{outline:none;border-color:var(--mark);box-shadow:0 1px 0 var(--mark)}"
     },
     {
       "name": "Revision Table",
       "kind": "custom",
       "description": "Fully ruled revision block (Rev, Date, Description).",
       "html": "<table class=\"ds-rev\"><thead><tr><th>Rev</th><th>Date</th><th>Description</th></tr></thead><tbody><tr><td>E</td><td>2026-12</td><td>Redrawn as a drawing set</td></tr><tr><td>D</td><td>2026-12</td><td>Motion between sheets</td></tr></tbody></table>",
-      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-rev{border-collapse:collapse;max-width:34rem;font:400 .9375rem Barlow,system-ui,sans-serif;color:var(--blue-deep);background:var(--sheet)}.ds-rev th,.ds-rev td{padding:3px 12px;border:1px solid var(--blue);text-align:left}.ds-rev th{font:400 .6875rem 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-mid)}.ds-rev td:first-child{font:700 1rem 'Barlow Condensed',sans-serif;color:var(--blue);width:3rem}"
+      "css": ":root{--sheet:#e7e8df;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#d9dce4;--mark:#b52d25}.ds-rev{border-collapse:collapse;max-width:34rem;font:400 .9375rem Barlow,system-ui,sans-serif;color:var(--blue-deep);background:var(--sheet)}.ds-rev th,.ds-rev td{padding:3px 12px;border:1px solid var(--blue);text-align:left}.ds-rev th{font:400 .6875rem 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-mid)}.ds-rev td:first-child{font:700 1rem 'Barlow Condensed',sans-serif;color:var(--blue);width:3rem}"
     }
   ],
   "narrative": {
@@ -361,7 +361,7 @@
     "donts": [
       "**Don't** round a corner or add a drop shadow; a `box-shadow` may only be an inset or 1px state stroke with no blur.",
       "**Don't** add a third ink, a gradient, or a dark section; the print is two inks on one sheet.",
-      "**Don't** fill a cell with Diazo Blue unless it is the one primary action, and don't leave Diazo Wash (#e6e8ef) as a resting background.",
+      "**Don't** fill a cell with Diazo Blue unless it is the one primary action, and don't leave Diazo Wash (#d9dce4) as a resting background.",
       "**Don't** use red pencil as decoration or for a heading.",
       "**Don't** put a small uppercase label above a heading as a kicker; a Label names a drawing block (General Notes, Revisions), it does not introduce a headline.",
       "**Don't** arrange projects as a card grid; they are picked from a ruled schedule."
@@ -370,6 +370,6 @@
   "designMdFingerprint": {
     "algorithm": "sha256",
     "normalization": "lf-v1",
-    "digest": "aeafe94e01a3725a4a5e5ad4fd4a1c4b621481dbd98ba6fca2398865c7a77a5b"
+    "digest": "b30f7c3b52ea49e4add441f01bafeee76eee394d4a80cfafb71d3e5acee0e25d"
   }
 }
