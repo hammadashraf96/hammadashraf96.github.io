@@ -49,7 +49,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
     return `rgb(${v.join(", ")})`;
   }
   const color = (name) => { probe.style.color = `var(--color-${name})`; return toRgb(getComputedStyle(probe).color); };
-  const C = { 1: color("ch1"), 2: color("ch2"), 3: color("ch3"), 4: color("ch4"), grid: color("rule"), cursor: color("muted") };
+  const C = { 1: color("ch1"), 2: color("ch2"), 3: color("ch3"), 4: color("ch4"), grid: color("rule"), cursor: color("mark"), sheet: color("paper") };
   const DIV_X = 10, DIV_Y = 8;
   const TIME_PER_DIV = 0.005; // 5 ms/div, shown in the readout
   const on = { 1: true, 2: true, 3: true, 4: true };
@@ -129,7 +129,45 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
       const cx = pos[active] * w;
       ctx.strokeStyle = C.cursor; ctx.setLineDash([3, 5]); ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(cx, 0); ctx.lineTo(cx, h); ctx.stroke(); ctx.setLineDash([]);
-      ctx.fillStyle = C[active]; ctx.beginPath(); ctx.arc(cx, f[active](cx), 4.5, 0, Math.PI * 2); ctx.fill();
+      const cy = f[active](cx);
+      ctx.fillStyle = C.cursor; ctx.beginPath(); ctx.arc(cx, cy, 4, 0, Math.PI * 2); ctx.fill();
+      // Red-pencil dimensions, as on a drawing: extension lines, arrowheads and a reading knocked out of the traces
+      const arrow = (x, y, dx, dy) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + dx * 9 - dy * 3.5, y + dy * 9 + dx * 3.5); ctx.lineTo(x + dx * 9 + dy * 3.5, y + dy * 9 - dx * 3.5); ctx.fill(); };
+      const label = (txt, x, y) => {
+        ctx.font = '700 15px "Barlow Condensed", sans-serif'; ctx.textBaseline = "middle";
+        const m = ctx.measureText(txt).width, lx = Math.min(w - m / 2 - 6, Math.max(m / 2 + 6, x));
+        ctx.fillStyle = C.sheet; ctx.fillRect(lx - m / 2 - 5, y - 10, m + 10, 20);
+        ctx.fillStyle = C.cursor; ctx.textAlign = "center"; ctx.fillText(txt, lx, y + 1);
+        ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
+      };
+      const dimH = (x1, x2, y, from, txt) => {
+        ctx.strokeStyle = C.cursor; ctx.fillStyle = C.cursor; ctx.lineWidth = 1;
+        ctx.font = '700 15px "Barlow Condensed", sans-serif';
+        const narrow = ctx.measureText(txt).width + 24 > x2 - x1, ext = narrow ? 16 : 0;
+        ctx.beginPath(); ctx.moveTo(x1, from); ctx.lineTo(x1, y - 5); ctx.moveTo(x2, from); ctx.lineTo(x2, y - 5); ctx.moveTo(x1 - ext, y); ctx.lineTo(x2 + ext, y); ctx.stroke();
+        // a span too short for its reading: arrows outside the extension lines, reading above, as drafting does
+        if (narrow) { arrow(x1, y, -1, 0); arrow(x2, y, 1, 0); label(txt, (x1 + x2) / 2, y - 16); }
+        else { arrow(x1, y, 1, 0); arrow(x2, y, -1, 0); label(txt, (x1 + x2) / 2, y); }
+      };
+      const dimV = (x, y1, y2, txt) => {
+        ctx.strokeStyle = C.cursor; ctx.fillStyle = C.cursor; ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(x, y1); ctx.lineTo(x, y2); ctx.stroke();
+        arrow(x, y1, 0, 1); arrow(x, y2, 0, -1); label(txt, x, (y1 + y2) / 2);
+      };
+      const near = (x0, p) => { let x = x0 + Math.floor((cx - x0) / p) * p; if (x + p > w - 4) x -= p; return Math.max(x, x0 % p); };
+      if (active === 1) {
+        const p = w / cycles, x0 = (((Math.PI / 2 + t * 1.4) / (2 * Math.PI)) * p) % p, xa = near(x0, p), top = h * ROW[1] - amp;
+        dimH(xa, xa + p, Math.max(30, top - 16), top - 3, `T = ${(screen / cycles * 1000).toFixed(1)} ms · ${meas[1][0]}`);
+        dimV(xa + p * 0.75, top, top + 2 * amp, meas[1][1] + "pp");
+      } else if (active === 2) {
+        const xb = Math.ceil((cx + offset) / bitW) * bitW - offset, x1 = xb + bitW > w - 4 ? xb - bitW : xb;
+        dimH(x1, x1 + bitW, y2 - hi - 16, y2 - hi - 3, meas[2][0]);
+      } else if (active === 3) {
+        const x0 = (period - shift % period) % period, xa = near(x0, period), y = h * ROW[3] + dy * 1.05;
+        dimH(xa, xa + period, y, h * ROW[3] + 4, meas[3][0]);
+      } else {
+        label(meas[4][0], cx, Math.max(14, cy - 30));
+      }
       nameEl.textContent = NAME[active];
       [freqEl.textContent, vppEl.textContent] = meas[active];
     } else {
@@ -204,7 +242,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   if (dishEl) new IntersectionObserver(async ([e], io) => {
     if (!e.isIntersecting) return;
     io.disconnect();
-    try { (await import("./vendor/drawings-contact.js?v=2")).transmitter(dishEl, { theme: "dark", label: "A telegraph key wired to a radio mast: press it, and the signal goes out." }); }
+    try { (await import("./vendor/drawings-contact.js?v=2")).transmitter(dishEl, { theme: "light", label: "A telegraph key wired to a radio mast: press it, and the signal goes out." }); }
     catch { dishEl.remove(); }
   }, { rootMargin: "300px" }).observe(dishEl);
 

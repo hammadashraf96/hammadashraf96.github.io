@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T21:41:38+00:00",
+  "title": "Design System: Hammad Ashraf",
+  "extensions": {
+    "colorMeta": {
+      "diazo-blue": {
+        "role": "primary",
+        "displayName": "Diazo Blue",
+        "canonical": "#2b3a8c",
+        "tonalRamp": [
+          "#1a1e32",
+          "#202c69",
+          "#2f3f98",
+          "#4054c4",
+          "#6f7ed3",
+          "#9da8e1",
+          "#c8ceee",
+          "#eeeff6"
+        ]
+      },
+      "diazo-deep": {
+        "role": "primary",
+        "displayName": "Diazo Deep",
+        "canonical": "#1c2030",
+        "tonalRamp": [
+          "#20232c",
+          "#333a57",
+          "#49547e",
+          "#616ea3",
+          "#8892b9",
+          "#aeb5d0",
+          "#d2d6e5",
+          "#f0f1f4"
+        ]
+      },
+      "diazo-mid": {
+        "role": "primary",
+        "displayName": "Diazo Mid",
+        "canonical": "#4a5699",
+        "tonalRamp": [
+          "#1e212e",
+          "#2d345d",
+          "#414b86",
+          "#5764ae",
+          "#808ac1",
+          "#a9b0d5",
+          "#cfd3e8",
+          "#f0f0f5"
+        ]
+      },
+      "diazo-tint": {
+        "role": "primary",
+        "displayName": "Diazo Tint",
+        "canonical": "#c9cde3",
+        "tonalRamp": [
+          "#1f212e",
+          "#2f365b",
+          "#444e83",
+          "#5a67aa",
+          "#838cbf",
+          "#abb1d3",
+          "#d0d3e7",
+          "#f0f1f5"
+        ]
+      },
+      "diazo-wash": {
+        "role": "primary",
+        "displayName": "Diazo Wash",
+        "canonical": "#e6e8ef",
+        "tonalRamp": [
+          "#21232b",
+          "#363c54",
+          "#4e5779",
+          "#67739d",
+          "#8c95b5",
+          "#b1b7cd",
+          "#d3d7e3",
+          "#f1f1f4"
+        ]
+      },
+      "red-pencil": {
+        "role": "secondary",
+        "displayName": "Red Pencil",
+        "canonical": "#b52d25",
+        "tonalRamp": [
+          "#351917",
+          "#721c17",
+          "#a52922",
+          "#d53930",
+          "#df6962",
+          "#e99a95",
+          "#f3c6c4",
+          "#f7eeed"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "canonical": "#f3f4f1",
+        "tonalRamp": [
+          "#272923",
+          "#484d3d",
+          "#676f58",
+          "#879173",
+          "#a4ac95",
+          "#c2c7b8",
+          "#dde0d7",
+          "#f3f3f1"
+        ]
+      },
+      "desk": {
+        "role": "neutral",
+        "displayName": "Desk",
+        "canonical": "#d9ddd6",
+        "tonalRamp": [
+          "#262824",
+          "#444b3e",
+          "#626d5a",
+          "#808e76",
+          "#9fa998",
+          "#bec5b9",
+          "#dbdfd8",
+          "#f2f3f2"
+        ]
+      },
+      "trace-pale": {
+        "role": "tertiary",
+        "displayName": "Trace Pale",
+        "canonical": "#8a92c8",
+        "tonalRamp": [
+          "#1e202f",
+          "#2c325e",
+          "#404987",
+          "#5561af",
+          "#7f87c3",
+          "#a8aed6",
+          "#ced2e8",
+          "#eff0f5"
+        ]
+      },
+      "trace-mid": {
+        "role": "tertiary",
+        "displayName": "Trace Mid",
+        "canonical": "#5f6ab3",
+        "tonalRamp": [
+          "#1e202e",
+          "#2c335d",
+          "#404987",
+          "#5661af",
+          "#7f88c2",
+          "#a9afd6",
+          "#cfd2e8",
+          "#f0f0f5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the home sheet only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Title of each inner sheet."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project, job or channel name inside a sheet."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Sentence under a sheet title; General Notes list."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Name of a drawing-set block (General Notes, Revisions)."
+      },
+      "cell-label": {
+        "displayName": "Cell Label",
+        "purpose": "Field name in title-block cells, readings, spec rows, table headers."
+      },
+      "reading": {
+        "displayName": "Reading",
+        "purpose": "Live measurement, in red pencil."
+      }
+    },
+    "shadows": [
+      {
+        "name": "picker-selected",
+        "value": "inset 0 0 0 2px #b52d25",
+        "purpose": "Selected picker row, a red-pencil box."
+      },
+      {
+        "name": "filter-active",
+        "value": "inset 0 -3px #b52d25",
+        "purpose": "Active project filter underline."
+      },
+      {
+        "name": "channel-on",
+        "value": "inset 0 -4px var(--c)",
+        "purpose": "Scope channel that is on, underlined in its trace colour."
+      },
+      {
+        "name": "field-focus",
+        "value": "0 1px 0 #b52d25",
+        "purpose": "Focused or invalid field: bottom rule doubled in red pencil."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Hovers, entrances, page-in slide."
+      },
+      {
+        "name": "ease-in",
+        "value": "cubic-bezier(0.7, 0, 0.84, 0)",
+        "purpose": "Page-out slide."
+      },
+      {
+        "name": "dur-micro",
+        "value": "120ms",
+        "purpose": "Press feedback (scale 0.97)."
+      },
+      {
+        "name": "dur-short",
+        "value": "200ms",
+        "purpose": "Colour and background transitions."
+      },
+      {
+        "name": "page-transition",
+        "value": "out 200ms / in 380ms, 24-32px slide; tab marker glides 420ms",
+        "purpose": "Cross-document view transition between sheets."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all animation and transition to 0.01ms",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "60rem"
+      },
+      {
+        "name": "phone",
+        "value": "47rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one filled action in a view.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Contact</a>",
+      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid var(--blue);border-radius:0;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;letter-spacing:.1em;text-decoration:none;transition:background-color 200ms cubic-bezier(.16,1,.3,1),color 200ms cubic-bezier(.16,1,.3,1)}.ds-btn-primary{background:var(--blue);color:var(--sheet)}.ds-btn-primary:hover{background:var(--blue-deep)}.ds-btn:focus-visible{outline:2px solid var(--mark);outline-offset:2px}.ds-btn:active{transform:scale(.97)}"
+    },
+    {
+      "name": "Ruled Button",
+      "kind": "button",
+      "refersTo": "button-ruled",
+      "description": "Secondary action drawn as a ruled cell.",
+      "html": "<button class=\"ds-btn-ruled\" type=\"button\">Copy</button>",
+      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-btn-ruled{min-height:48px;padding:0 24px;border:1px solid var(--blue);border-radius:0;background:transparent;color:var(--blue);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;letter-spacing:.1em;cursor:pointer}.ds-btn-ruled:hover{background:var(--blue-wash);color:var(--mark)}.ds-btn-ruled:focus-visible{outline:2px solid var(--mark);outline-offset:2px}.ds-btn-ruled:active{transform:scale(.97)}"
+    },
+    {
+      "name": "Sheet Index",
+      "kind": "nav",
+      "refersTo": "sheet-tab",
+      "description": "Page tabs as a drawing set's sheet index, current sheet in red pencil.",
+      "html": "<nav class=\"ds-index\"><a href=\"#\" aria-current=\"page\"><small>SH 1</small>Home</a><a href=\"#\"><small>SH 2</small>About</a><a href=\"#\"><small>SH 3</small>Skills</a></nav>",
+      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-index{display:flex;border:1px solid var(--blue);background:var(--sheet)}.ds-index a{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:6px 20px;border-right:1px solid var(--blue);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;line-height:1.1;letter-spacing:.08em;text-decoration:none;color:var(--blue)}.ds-index a:last-child{border-right:0}.ds-index small{font-size:.6875rem;font-weight:400;letter-spacing:.12em;color:var(--blue-mid)}.ds-index a:hover{color:var(--mark);background:var(--blue-wash)}.ds-index a[aria-current=page],.ds-index a[aria-current=page] small{color:var(--mark)}.ds-index a[aria-current=page]::after{content:'';position:absolute;left:14px;right:14px;bottom:6px;height:2px;background:var(--mark)}.ds-index a:focus-visible{outline:2px solid var(--mark);outline-offset:-4px}"
+    },
+    {
+      "name": "Title Block",
+      "kind": "custom",
+      "refersTo": "title-block-cta",
+      "description": "Ruled title block that ends every sheet, with the filled Contact cell.",
+      "html": "<div class=\"ds-tb\"><p class=\"ds-tb-name\"><span>Drawn by</span>Hammad Ashraf</p><p><span>Sheet</span>1 of 6</p><p><span>Title</span>Test &amp; Validation Engineer</p><p><span>Current</span>Advantest, since 2024</p><a class=\"ds-tb-cta\" href=\"#\">Contact</a></div>",
+      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-tb{display:grid;grid-template-columns:1.3fr 1fr .8fr;max-width:680px;border-top:1px solid var(--blue);border-left:1px solid var(--blue);background:var(--sheet);font-family:Barlow,system-ui,sans-serif;color:var(--blue-deep)}.ds-tb>*{margin:0;padding:8px 14px;border-right:1px solid var(--blue);border-bottom:1px solid var(--blue);font-size:.9375rem;line-height:1.3}.ds-tb span{display:block;margin-bottom:2px;font:400 .6875rem/1.2 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-mid)}.ds-tb-name{grid-column:span 2;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1.625rem!important;letter-spacing:.04em}.ds-tb-cta{display:flex;align-items:center;justify-content:center;background:var(--blue);color:var(--sheet);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1.125rem;letter-spacing:.12em;text-decoration:none;transition:background-color 200ms}.ds-tb-cta:hover{background:var(--mark)}.ds-tb-cta:focus-visible{outline:2px solid var(--mark);outline-offset:2px}"
+    },
+    {
+      "name": "Picker Schedule",
+      "kind": "chip",
+      "refersTo": "picker-row",
+      "description": "Choices as an overlapped ruled schedule; the chosen row boxed in red pencil.",
+      "html": "<div class=\"ds-pick\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Job Agent</button><button role=\"tab\" aria-selected=\"false\">Utter</button><button role=\"tab\" aria-selected=\"false\">RF Test Lab</button></div>",
+      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-pick{display:flex;flex-direction:column;padding:1px 0 0 1px;max-width:320px}.ds-pick button{min-height:48px;margin:-1px 0 0 -1px;padding:8px 16px;border:1px solid var(--blue);border-radius:0;background:none;color:var(--blue);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1rem;letter-spacing:.06em;text-align:left;cursor:pointer}.ds-pick button:hover{background:var(--blue-wash);color:var(--blue-deep)}.ds-pick button[aria-selected=true]{color:var(--mark);background:var(--sheet);box-shadow:inset 0 0 0 2px var(--mark)}.ds-pick button:focus-visible{outline:2px solid var(--mark);outline-offset:-5px}"
+    },
+    {
+      "name": "Scope Readings",
+      "kind": "card",
+      "refersTo": "scope-reading",
+      "description": "Ruled table of live measurements under Detail A.",
+      "html": "<dl class=\"ds-read\"><div><dt>Sine frequency</dt><dd>81.1 Hz</dd></div><div><dt>Peak to peak</dt><dd>2.30 V</dd></div><div><dt>Time base</dt><dd>5.00 ms/div</dd></div></dl>",
+      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;border:1px solid var(--blue);background:var(--sheet)}.ds-read div{padding:8px 14px}.ds-read div+div{border-left:1px solid var(--blue)}.ds-read dt{font:400 .6875rem/1.2 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-mid)}.ds-read dd{margin:2px 0 0;font:700 1.375rem/1.1 'Barlow Condensed',sans-serif;color:var(--mark);font-variant-numeric:tabular-nums;white-space:nowrap}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "form-input",
+      "description": "A line to write on; the rule turns red pencil on focus or error.",
+      "html": "<label class=\"ds-field\">Your email<input type=\"email\" placeholder=\"you@company.com\"></label>",
+      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-field{display:grid;gap:6px;max-width:360px;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:.8125rem;letter-spacing:.14em;color:var(--blue)}.ds-field input{min-height:48px;padding:10px 2px;border:0;border-bottom:1px solid var(--blue);border-radius:0;background:transparent;color:var(--blue-deep);font:400 1.0625rem Barlow,system-ui,sans-serif;letter-spacing:0;text-transform:none}.ds-field input::placeholder{color:var(--blue-mid);opacity:1}.ds-field input:focus{outline:none;border-color:var(--mark);box-shadow:0 1px 0 var(--mark)}"
+    },
+    {
+      "name": "Revision Table",
+      "kind": "custom",
+      "description": "Fully ruled revision block (Rev, Date, Description).",
+      "html": "<table class=\"ds-rev\"><thead><tr><th>Rev</th><th>Date</th><th>Description</th></tr></thead><tbody><tr><td>E</td><td>2026-12</td><td>Redrawn as a drawing set</td></tr><tr><td>D</td><td>2026-12</td><td>Motion between sheets</td></tr></tbody></table>",
+      "css": ":root{--sheet:#f3f4f1;--blue:#2b3a8c;--blue-deep:#1c2030;--blue-mid:#4a5699;--blue-tint:#c9cde3;--blue-wash:#e6e8ef;--mark:#b52d25}.ds-rev{border-collapse:collapse;max-width:34rem;font:400 .9375rem Barlow,system-ui,sans-serif;color:var(--blue-deep);background:var(--sheet)}.ds-rev th,.ds-rev td{padding:3px 12px;border:1px solid var(--blue);text-align:left}.ds-rev th{font:400 .6875rem 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-mid)}.ds-rev td:first-child{font:700 1rem 'Barlow Condensed',sans-serif;color:var(--blue);width:3rem}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Diazo Drawing Set",
+    "overview": "Every page is one sheet of an engineering drawing set, printed as a diazo whiteprint, and the visitor reads it the way an engineer reads a print: title block first, then the detail views. The sheet sits on a grey desk inside a heavy border and an inner hairline, with zone numbers across the top margin and zone letters down the side. Everything on the sheet is drawn in one blue ink at full strength or as a tint; the only second ink is red pencil, the checker's markup, which marks what is live, chosen or under the pointer.\n\nThe site refuses the developer-portfolio default: no dark hero, no gradient, no card grid, nothing lifted off the page. Structure comes from ruled lines and cells, the way a print holds a title block, a revision table and a parts schedule. The home page's working oscilloscope is drawn as Detail A, with its readings in a ruled table and red-pencil dimension lines measuring the traces.",
+    "keyCharacteristics": [
+      "Two inks on a pale sheet: diazo blue for everything printed, red pencil for markup only.",
+      "Hairline rules and ruled cells do all the structural work; no radii, no elevation.",
+      "Condensed uppercase drafting lettering for names, tabs, labels and readings over a plain Barlow body.",
+      "Drawing-set furniture as navigation and content: sheet index tabs (SH 1 to SH 6), title block, revision table, spec schedule, detail callouts."
+    ],
+    "rules": [
+      {
+        "name": "The Two-Ink Rule",
+        "body": "Everything printed is a density of diazo blue; red pencil is the only other ink, and it appears only where something is live, chosen, focused or wrong. A red element that is merely decorative is a defect.",
+        "section": "colors"
+      },
+      {
+        "name": "The Wash Is A Hover Rule",
+        "body": "Diazo Wash appears under the pointer and nowhere at rest. Solid Diazo Blue fills are reserved for the one primary action in a view (the title-block Contact cell, the primary button, the skip link).",
+        "section": "colors"
+      },
+      {
+        "name": "The Lettering Rule",
+        "body": "Anything that names, labels or measures is set in Barlow Condensed uppercase; anything that explains is set in Barlow sentence case. Tracking widens as size drops (0.01em on headings, 0.08 to 0.12em on tabs and buttons, 0.16em on labels).",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Print Rule",
+        "body": "Nothing casts a shadow. A `box-shadow` is allowed only as a rule stroke (inset or 1px, no blur) that marks state.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** draw every new block as drawing-set furniture: a ruled schedule, a table with Cell Label headers, a detail view with a \"Detail\" caption, or a title-block cell.",
+      "**Do** use 1px Diazo Blue (#2b3a8c) hairlines for walls and 1px Diazo Tint (#c9cde3) for rows inside them.",
+      "**Do** keep Red Pencil (#b52d25) for live readings, the current or selected state, focus, errors and hover text.",
+      "**Do** set names, labels, tabs and numbers in Barlow Condensed uppercase with tabular figures for measurements, and prose in Barlow sentence case.",
+      "**Do** end every sheet with the title block and its filled Contact cell.",
+      "**Do** overlap adjacent ruled controls by -1px so they read as one schedule."
+    ],
+    "donts": [
+      "**Don't** round a corner or add a drop shadow; a `box-shadow` may only be an inset or 1px state stroke with no blur.",
+      "**Don't** add a third ink, a gradient, or a dark section; the print is two inks on one sheet.",
+      "**Don't** fill a cell with Diazo Blue unless it is the one primary action, and don't leave Diazo Wash (#e6e8ef) as a resting background.",
+      "**Don't** use red pencil as decoration or for a heading.",
+      "**Don't** put a small uppercase label above a heading as a kicker; a Label names a drawing block (General Notes, Revisions), it does not introduce a headline.",
+      "**Don't** arrange projects as a card grid; they are picked from a ruled schedule."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "aeafe94e01a3725a4a5e5ad4fd4a1c4b621481dbd98ba6fca2398865c7a77a5b"
+  }
+}
