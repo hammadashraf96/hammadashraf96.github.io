@@ -14,8 +14,8 @@
 :root {
   color-scheme: light;
   /* the print */
-  --sheet: #f3f4f1; --desk: #d9ddd6;
-  --blue: #2b3a8c; --blue-deep: #1c2030; --blue-mid: #4a5699; --blue-tint: #c9cde3; --blue-wash: #e6e8ef;
+  --sheet: #e7e8df; --desk: #b8bdb1;
+  --blue: #2b3a8c; --blue-deep: #1c2030; --blue-mid: #4a5699; --blue-tint: #c9cde3; --blue-wash: #d9dce4;
   --mark: #b52d25;
   /* names the shared scripts read */
   --color-paper: var(--sheet); --color-paper-2: var(--sheet); --color-ink: var(--blue-deep); --color-muted: var(--blue-mid);
@@ -79,7 +79,7 @@ main { flex: 1 0 auto; width: 100%; }
 
 /* title block: every sheet ends with it */
 .tblock { padding: 0; margin-top: var(--space-lg); display: flex; justify-content: flex-end; }
-.tb-grid { width: min(100%, 680px); display: grid; grid-template-columns: 1.3fr 1fr 0.8fr; border-top: var(--hair); border-left: var(--hair); }
+.tb-grid { width: min(100%, 680px); display: grid; grid-template-columns: 1.3fr 1fr 0.8fr; border: var(--hair); }
 .tb-grid > * { margin: 0; padding: 8px 14px; border-right: var(--hair); border-bottom: var(--hair); font-size: 0.9375rem; line-height: 1.3; color: var(--blue-deep); }
 .tb-grid > :nth-child(2), .tb-grid > :nth-child(5), .tb-grid > :nth-child(8) { border-right: 0; }
 .tb-grid span:first-child { display: block; margin-bottom: 2px; font: 400 0.6875rem/1.2 var(--font-letter); letter-spacing: 0.16em; text-transform: uppercase; color: var(--blue-mid); }
