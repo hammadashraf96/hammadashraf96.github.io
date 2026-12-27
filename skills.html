@@ -6,49 +6,65 @@
   <title>Skills | Hammad Ashraf</title>
   <meta name="description" content="Hammad Ashraf, Test &amp; Validation Engineer: test, embedded, software and AI skills." />
   <meta name="author" content="Hammad Ashraf" />
-  <meta name="theme-color" content="#b8bdb1" />
+  <meta name="theme-color" content="#0b0a0c" />
   <meta property="og:title" content="Hammad Ashraf, Test &amp; Validation Engineer" />
   <meta property="og:description" content="Hardware bring-up, ATE platforms, flying probe and the automation that ties them together." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hammadashraf96.github.io/" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="preload" href="assets/fonts/barlow-condensed-400-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=sheet10" />
+  <link rel="preload" href="assets/fonts/barlow-700-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=ember3" />
   <link rel="stylesheet" href="motion.css?v=1" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-
-  <div class="zones" aria-hidden="true"><span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span></div>
-  <div class="zones zones-side" aria-hidden="true"><span>D</span><span>C</span><span>B</span><span>A</span></div>
-  <header class="sheet-head" id="nav">
+  <header class="top container" id="nav">
     <a class="brand" href="index.html">Hammad Ashraf</a>
-    <nav aria-label="Pages"><a href="index.html"><small>SH 1</small>Home</a><a href="about.html"><small>SH 2</small>About</a><a href="skills.html" aria-current="page"><small>SH 3</small>Skills</a><a href="experience.html"><small>SH 4</small>Experience</a><a href="projects.html"><small>SH 5</small>Projects</a><a href="contact.html"><small>SH 6</small>Contact</a></nav>
+    <nav aria-label="Pages"><div class="tabs"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html" aria-current="page">Skills</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a></div><a class="cta" href="contact.html">Get in touch</a></nav>
   </header>
 
     <main id="main">
     <section class="page container">
-      <h1 class="title">What I bring to a bench</h1>
-      <p class="lead">Four channels. Pick one to see what is on it.</p>
+      <h1 class="title">What I bring <span class="ghost">to a bench</span></h1>
+      <p class="lead">Four channels on the scope, four kinds of work. Point at a trace to change it, then pick a channel below to see what is on it.</p>
+      <figure class="bench" data-no-motion>
+        <div class="scope" role="group" aria-label="Oscilloscope. Point at a trace, or touch it, and move sideways to change it.">
+          <div class="scope-top">
+            <button type="button" class="ch" data-ch="1" aria-pressed="true" style="--c: var(--color-ch1)">Sine</button>
+            <button type="button" class="ch" data-ch="2" aria-pressed="true" style="--c: var(--color-ch2)">CAN bus</button>
+            <button type="button" class="ch" data-ch="3" aria-pressed="true" style="--c: var(--color-ch3)">Ring-down</button>
+            <button type="button" class="ch" data-ch="4" aria-pressed="true" style="--c: var(--color-ch4)">Voice</button>
+            <button type="button" class="run" id="scope-run">Stop</button>
+          </div>
+          <canvas id="scope" aria-hidden="true"></canvas>
+          <dl class="scope-read">
+            <div><dt id="meas-name">Sine frequency</dt><dd id="meas-freq">81.1 Hz</dd></div>
+            <div><dt>Peak to peak</dt><dd id="meas-vpp">2.30 V</dd></div>
+            <div><dt>Time base</dt><dd>5.00 ms/div</dd></div>
+          </dl>
+        </div>
+        <figcaption>A live scope. Point at a trace, or drag on a phone, to change it.</figcaption>
+      </figure>
+      <h2 class="h2 skills-h">The four channels</h2>
       <div class="channels side" data-pick="Skill areas">
         <article class="channel" id="test" data-name="Test &amp; Validation" style="--c: var(--color-ch1)">
           <svg class="wave" viewBox="0 0 120 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path pathLength="1" d="M0 20 C10 -4 20 -4 30 20 S50 44 60 20 S80 -4 90 20 S110 44 120 20" /></svg>
-          <h2 class="sub">Test &amp; Validation</h2>
+          <h3 class="sub">Test &amp; Validation</h3>
           <ul><li>Advantest V93000 ATE</li><li>Flying probe (Acculogic)</li><li>PCBA test fixtures</li><li>Hardware bring-up</li><li>Root cause analysis, 5 Whys</li><li>FPY &amp; Pareto analysis</li><li>Oscilloscopes</li><li>Logic analyzers</li><li>Test documentation</li><li>TI UniFlash, MSP Flasher</li><li>PMBus, TI Fusion Digital Power</li><li>Device programmers (BK Pg4uw)</li><li>VNA data (METAS)</li><li>TDR and VNA simulation</li></ul>
         </article>
         <article class="channel" id="hardware" data-name="Hardware &amp; Embedded" style="--c: var(--color-ch2)">
           <svg class="wave" viewBox="0 0 120 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path pathLength="1" d="M0 32H14V8H26V32H34V8H58V32H66V8H74V32H98V8H108V32H120" /></svg>
-          <h2 class="sub">Hardware &amp; Embedded</h2>
+          <h3 class="sub">Hardware &amp; Embedded</h3>
           <ul><li>Power electronics</li><li>Inverters, DC-DC</li><li>CAN bus</li><li>OpenECU M130</li><li>ESP32-S3</li><li>nRF52840</li><li>MSP430</li><li>Bluetooth Low Energy</li><li>Arduino, PlatformIO</li><li>KiCad</li><li>OpenSCAD enclosures</li></ul>
         </article>
         <article class="channel" id="software" data-name="Software &amp; Automation" style="--c: var(--color-ch3)">
           <svg class="wave" viewBox="0 0 120 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path pathLength="1" d="M0 20H14C18 20 18 5 22 5C26 5 26 32 30 32C34 32 34 11 38 11C42 11 42 26.5 46 26.5C50 26.5 50 16 54 16C58 16 58 22.5 62 22.5C66 22.5 66 20 70 20H120" /></svg>
-          <h2 class="sub">Software &amp; Automation</h2>
+          <h3 class="sub">Software &amp; Automation</h3>
           <ul><li>Python</li><li>C++</li><li>SQL / MySQL</li><li>FastAPI</li><li>Node.js</li><li>REST APIs, OAuth 2.0</li><li>Playwright</li><li>JavaScript, Canvas, SVG</li><li>Web Audio, motion graphics</li><li>TypeScript, React</li><li>React Native, Expo</li><li>three.js, WebAssembly</li><li>Swift</li><li>Java</li><li>MATLAB</li><li>LabVIEW</li></ul>
         </article>
         <article class="channel" id="ai" data-name="AI &amp; Tooling" style="--c: var(--color-ch4)">
           <svg class="wave" viewBox="0 0 120 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path pathLength="1" d="M0 20H8L12 14L16 27L20 8L24 33L28 4L32 36L36 10L40 30L44 15L48 24L52 20H66L70 12L74 29L78 5L82 35L86 11L90 28L94 17L98 22L102 20H120" /></svg>
-          <h2 class="sub">AI &amp; Tooling</h2>
+          <h3 class="sub">AI &amp; Tooling</h3>
           <ul><li>Claude API, Claude Code</li><li>Claude Code skills and plugins</li><li>Voice assistants</li><li>Whisper, TTS</li><li>Remotion, ComfyUI</li><li>Microsoft Graph</li><li>Tailscale</li><li>Git, GitHub Actions</li><li>Docker</li><li>PuTTY, WinSCP</li><li>JIRA, Confluence</li><li>MongoDB</li></ul>
         </article>
       </div>
@@ -56,22 +72,16 @@
     </section>
   </main>
 
-  <footer class="tblock container">
-    <div class="tb-grid">
-      <p class="tb-name"><span>Drawn by</span>Hammad Ashraf</p>
-      <p><span>Sheet</span>3 of 6 · Skills</p>
-      <p><span>Title</span>Test &amp; Validation Engineer</p>
-      <p><span>Current</span>Advantest, since 2024</p>
-      <a class="tb-cta" href="contact.html">Contact</a>
-      <p><span>Rev</span>E</p>
-      <p><span>Date</span>2026-12</p>
-      <p><span>Scale</span>1:1</p>
-      <p class="tb-note"><span>Notes</span>© <span id="year">2026</span>. Hand-built in HTML, CSS and JavaScript. Line drawings: my own, drawn on the <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">Hairline</a> engine. Code on <a href="https://github.com/hammadashraf96" target="_blank" rel="noopener">GitHub</a>.</p>
+  <footer class="foot">
+    <div class="container foot-in">
+      <p class="foot-big">Have a board that needs testing?<br /><span class="ghost">Let’s talk.</span></p>
+      <a class="cta" href="contact.html">Get in touch</a>
+      <p class="foot-note"><span>© <span id="year">2026</span> Hammad Ashraf. Hand-built in HTML, CSS and JavaScript.</span><span>Line drawings: my own, drawn on the <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">Hairline</a> engine. Code on <a href="https://github.com/hammadashraf96" target="_blank" rel="noopener">GitHub</a>.</span></p>
     </div>
   </footer>
 
-  <script src="pick.js?v=sheet1"></script>
-  <script src="main.js?v=sheet4" defer></script>
-  <script src="motion.js?v=1" defer></script>
+  <script src="pick.js?v=ember1"></script>
+  <script src="main.js?v=ember1" defer></script>
+  <script src="motion.js?v=2" defer></script>
 </body>
 </html>
