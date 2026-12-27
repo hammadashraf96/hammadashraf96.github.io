@@ -6,14 +6,15 @@
   <title>Skills | Hammad Ashraf</title>
   <meta name="description" content="Hammad Ashraf, Test &amp; Validation Engineer: test, embedded, software and AI skills." />
   <meta name="author" content="Hammad Ashraf" />
-  <meta name="theme-color" content="#0b0a0c" />
+  <meta name="theme-color" content="#ece2cc" />
   <meta property="og:title" content="Hammad Ashraf, Test &amp; Validation Engineer" />
   <meta property="og:description" content="Hardware bring-up, ATE platforms, flying probe and the automation that ties them together." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hammadashraf96.github.io/" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preload" href="assets/fonts/barlow-700-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=ember3" />
+  <link rel="preload" href="assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=mission4" />
   <link rel="stylesheet" href="motion.css?v=1" />
 </head>
 <body>
@@ -37,7 +38,7 @@
             <button type="button" class="run" id="scope-run">Stop</button>
           </div>
           <canvas id="scope" aria-hidden="true"></canvas>
-          <dl class="scope-read">
+          <dl class="scope-read" aria-live="polite">
             <div><dt id="meas-name">Sine frequency</dt><dd id="meas-freq">81.1 Hz</dd></div>
             <div><dt>Peak to peak</dt><dd id="meas-vpp">2.30 V</dd></div>
             <div><dt>Time base</dt><dd>5.00 ms/div</dd></div>
@@ -81,7 +82,7 @@
   </footer>
 
   <script src="pick.js?v=ember1"></script>
-  <script src="main.js?v=ember1" defer></script>
+  <script src="main.js?v=mission2" defer></script>
   <script src="motion.js?v=2" defer></script>
 </body>
 </html>

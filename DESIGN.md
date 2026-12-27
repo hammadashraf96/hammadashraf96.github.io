@@ -1,43 +1,35 @@
 ---
 name: Hammad Ashraf
-description: Test and validation engineer's portfolio. "Ember": a near-black page, one orange glow behind a cut-out portrait, big grotesque type.
+description: Test and validation engineer's portfolio, printed as a retro mission poster: cream stock, navy ink, one red sun, halftone.
 colors:
-  night: "#0b0a0c"
-  coal: "#151316"
-  coal-raised: "#1d1a1e"
-  line: "#2e2a2f"
-  cream: "#f4efe9"
-  ash: "#b9aea4"
-  ember: "#ff6a13"
-  ember-hi: "#ff8a3d"
-  ember-deep: "#c2320f"
-  wine: "#6e130f"
-  trace-amber: "#ffc27a"
-  trace-red: "#e2483a"
+  paper: "#ece2cc"
+  paper-panel: "#e4d8bf"
+  paper-raised: "#dccfb2"
+  line: "#c9bc9b"
+  ink: "#1a2240"
+  ink-soft: "#4a5070"
+  sun: "#e0451d"
+  red: "#b8320d"
+  red-hover: "#a82e0c"
+  trace-ochre: "#c98a1a"
+  trace-blue: "#5a6aa8"
 typography:
   display:
-    fontFamily: "Barlow, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(4.1rem, 9vw, 9.25rem)"
+    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
+    fontSize: "clamp(4.5rem, 9.6vw, 10rem)"
     fontWeight: 700
     lineHeight: 0.86
-    letterSpacing: "-0.04em"
+    letterSpacing: "0.005em"
   headline:
-    fontFamily: "Barlow, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(2.6rem, 6vw, 5.5rem)"
+    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
+    fontSize: "clamp(3rem, 7vw, 6.5rem)"
     fontWeight: 700
-    lineHeight: 0.92
-    letterSpacing: "-0.035em"
+    lineHeight: 0.88
   title:
     fontFamily: "Barlow, ui-sans-serif, system-ui, sans-serif"
     fontSize: "1.6rem"
     fontWeight: 700
     lineHeight: 1.1
-    letterSpacing: "-0.015em"
-  lead:
-    fontFamily: "Barlow, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.2rem"
-    fontWeight: 400
-    lineHeight: 1.55
   body:
     fontFamily: "Barlow, ui-sans-serif, system-ui, sans-serif"
     fontSize: "1.0625rem"
@@ -45,91 +37,61 @@ typography:
     lineHeight: 1.55
   label:
     fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "0.85rem"
+    fontSize: "0.95rem"
     fontWeight: 700
-    lineHeight: 1
-    letterSpacing: "0.16em"
-  reading:
-    fontFamily: "Barlow, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.35rem"
-    fontWeight: 700
-    lineHeight: 1.2
-    fontFeature: "\"tnum\" 1"
+    lineHeight: 1.35
+    letterSpacing: "0.14em"
 rounded:
   pill: "99px"
   panel: "20px"
-  field: "13px"
-spacing:
-  pad: "clamp(20px, 4vw, 56px)"
-  max: "1408px"
 components:
   button-primary:
-    backgroundColor: "{colors.ember}"
-    textColor: "{colors.night}"
+    backgroundColor: "{colors.red}"
+    textColor: "{colors.paper}"
     rounded: "{rounded.pill}"
-    padding: "0 26px"
     height: "50px"
-  button-primary-hover:
-    backgroundColor: "{colors.ember-hi}"
-    textColor: "{colors.night}"
   button-outline:
     backgroundColor: "transparent"
-    textColor: "{colors.cream}"
+    textColor: "{colors.ink}"
     rounded: "{rounded.pill}"
-    padding: "0 26px"
     height: "50px"
-  tab:
-    backgroundColor: "transparent"
-    textColor: "{colors.ash}"
-    rounded: "{rounded.pill}"
-    padding: "8px 16px"
   tab-current:
-    backgroundColor: "{colors.coal-raised}"
-    textColor: "{colors.cream}"
-  picker-selected:
-    backgroundColor: "{colors.cream}"
-    textColor: "{colors.night}"
-    rounded: "{rounded.pill}"
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.paper}"
   panel:
-    backgroundColor: "{colors.coal}"
+    backgroundColor: "{colors.paper-panel}"
     rounded: "{rounded.panel}"
 ---
 
-# Ember
+# Mission poster
 
 ## Overview
-A hiring manager lands on a dark page with one warm light in it: the engineer, cut out of a photo, standing in an orange glow. The type is big and tight, with one word of each headline outlined, so the page reads like a poster for a person rather than a template. Everything else stays quiet: near-black panels, thin hairlines, cream text. Orange is spent only on the glow, the primary buttons, live readings and small marks.
+The site reads as a retro space-agency poster for one engineer. The paper is cream stock with a faint halftone screen. Type is navy ink in tall condensed capitals, and one line of each headline is printed in red. On Home, the engineer is cropped waist-up and printed in navy halftone over a big red sun, with a dashed stamp in the corner and a navy band of platforms under him.
 
 ## Colors
-- **Night** `#0b0a0c` is the page. **Coal** `#151316` holds every panel; **coal-raised** `#1d1a1e` is the current tab and hover.
-- **Line** `#2e2a2f` is every border and rule.
-- **Cream** `#f4efe9` is text and the selected picker; **ash** `#b9aea4` is secondary text (8.9:1 on night).
-- **Ember** `#ff6a13` is the one accent: primary buttons, the scope's sine, bullets. **Ember-hi** `#ff8a3d` is hover and readings. **Wine** `#6e130f` is the outer edge of the glow.
-- Scope traces: ember, **trace-amber** `#ffc27a`, cream and **trace-red** `#e2483a`.
+- **Paper** `#ece2cc` is the page; **paper-panel** `#e4d8bf` holds panels; **paper-raised** `#dccfb2` is hover.
+- **Ink** `#1a2240` is text, the current tab and the band (12:1 on paper). **Ink-soft** `#4a5070` is secondary text (6.1:1).
+- **Sun** `#e0451d` is the circle and large red type only (3.2:1, large text only). **Red** `#b8320d` is buttons and small red text (4.7:1 with paper).
+- Scope traces: sun, ochre `#c98a1a`, ink, blue `#5a6aa8`.
 
 ## Typography
-Barlow 400/700 for everything, self-hosted. Display and headlines are 700 with tracking near -0.04em and line-height under 0.95; the second half of each headline is outlined (`.ghost`, a 1.25–1.5px cream stroke). Barlow Condensed 700 in uppercase with wide tracking is for small labels only (spec terms, scope reading names, the platforms strip, status chips).
+Barlow Condensed 700 in capitals is used for display, headlines, the stamp and the band. Barlow 400/700 is used for reading text, buttons and tabs. The `.ghost` line of a headline is set in sun red.
 
 ## Layout
-- One page per tab. The header is the brand, a pill of tabs, and an orange "Get in touch" pill that leads to Contact.
-- Home is one screen: the headline on the left, the portrait in its glow in the middle, a short note on the right and a platforms strip under it. On a phone they stack: headline, buttons, portrait, note.
-- Inner pages open with a headline, then a picker: tabs on the left with the panel on the right on desktop, and pill tabs above the panel on a phone.
-- The footer asks "Have a board that needs testing? Let's talk." beside the same orange pill.
-
-## Elevation and depth
-No shadows. Depth comes from the glow behind the portrait and from coal panels on night. The current contact pill gets a 1px orange ring.
+- One page per tab. The header is the brand, a pill of tabs (the current one in solid ink) and a red "Get in touch" pill.
+- Home: the headline and lead on the left, the portrait and sun in the middle, the stamp at top right, the platforms band below. On a phone, the stamp sits at the top right above the headline, and the portrait follows the buttons.
+- The portrait is img/me.webp: the rembg cut-out, treated as a navy two-ink halftone and cropped at the waist.
 
 ## Components
-- **Buttons:** orange pill (primary) and cream-outline pill. The header and footer pills end in a dark disc with an arrow.
-- **Pickers** (pick.js): the selected tab is cream on night, the rest are outlined and ash.
-- **Scope** (Skills): a coal panel with channel pills (a dot in each trace colour), a cream Run/Stop pill, the canvas, and three readings in ember-hi tabular numerals.
-- **Chips:** skill and stack chips are hairline pills; status chips are ember text on a 12% ember tint.
+- **Buttons:** a red pill and an ink-outline pill. The header and footer pills end in a cream disc with a red arrow.
+- **Pickers:** the selected tab is solid ink with paper text.
+- **Stamp:** a 2px dashed ink box holding a red condensed figure and label lines.
+- **Band:** an ink strip with spaced condensed capitals; the first item is in light red.
 
 ## Motion
-The shared motion layer (motion.css/js): the content slides between pages, the current-tab pill glides, headline words rise, things fade in as they scroll. Project screenshots scale up 2% on hover. Nothing moves under reduced motion.
+This is the shared motion layer: content slides between pages and the current-tab pill glides. Nothing moves under reduced motion.
 
 ## Do and don't
-- Do keep orange to a few places on each screen.
-- Do keep the portrait as a real cut-out (img/me.webp, from rembg on this machine), never a circle crop.
-- Don't add stat rows with big numbers, eyebrows over headings, or glass panels.
-- Don't use gradient text. The outlined word is the only type effect.
+- Do keep red to the sun, one headline line, buttons and small marks.
+- Don't use the sun-red text colour below 24px. Use red there instead.
+- Don't add glows, gradients or shadows. This is flat print.
