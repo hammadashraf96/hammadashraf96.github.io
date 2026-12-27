@@ -18,10 +18,18 @@
   if (cur) { cur.classList.add("m-tab-host"); const m = document.createElement("span"); m.className = "m-tab"; m.setAttribute("aria-hidden", "true"); cur.append(m); }
 
   // Copy buttons: [data-copy="text"] copies it and says so for a moment
-  document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(b.dataset.copy); } catch { return; }
-    const was = b.innerHTML; b.innerHTML = '<span class="m-copied">Copied</span>'; setTimeout(() => (b.innerHTML = was), 1600);
-  }));
+  document.querySelectorAll("[data-copy]").forEach((b) => {
+    const was = b.innerHTML, label = b.getAttribute("aria-label");
+    let timer = 0;
+    b.addEventListener("click", async () => {
+      let ok = true;
+      try { await navigator.clipboard.writeText(b.dataset.copy); } catch { ok = false; }
+      clearTimeout(timer);
+      const msg = ok ? "Copied" : "Couldn’t copy";
+      b.innerHTML = `<span class="m-copied">${msg}</span>`; if (label) b.setAttribute("aria-label", msg);
+      timer = setTimeout(() => { b.innerHTML = was; if (label) b.setAttribute("aria-label", label); }, 1600);
+    });
+  });
 
   if (still) return;
   root.classList.add("m-js");
@@ -50,7 +58,7 @@
   const pick = "main :is(h2, h3, p, li, figure, table, pre, blockquote, dl, form, img, canvas, [class*='card'], [class*='tile'])";
   const seen = new Set();
   const els = [...document.querySelectorAll(pick)].filter((el) => {
-    if (el.closest("nav, header, h1, [data-no-motion], .m-kin")) return false;
+    if (el.closest("nav, header, h1, [data-no-motion], .m-kin, [role='tabpanel'], [hidden]")) return false;
     for (let p = el.parentElement; p; p = p.parentElement) if (seen.has(p)) return false;
     seen.add(el); return true;
   });
