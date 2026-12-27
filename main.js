@@ -34,7 +34,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   const vppEl = document.getElementById("meas-vpp");
   const runBtn = document.getElementById("scope-run");
   // Canvas colours: the DESIGN.md palette, written out because Safari could read the CSS ones back as black
-  const C = { 1: "#ff6a13", 2: "#ffc27a", 3: "#f4efe9", 4: "#e2483a", grid: "#3a3439", cursor: "#ff8a3d", sheet: "#151316" };
+  const C = { 1: "#b8320d", 2: "#9a6508", 3: "#1a2240", 4: "#5a6aa8", grid: "#cbbf9f", cursor: "#b8320d", sheet: "#e4d8bf" };
   const DIV_X = 10, DIV_Y = 8;
   const TIME_PER_DIV = 0.005; // 5 ms/div, shown in the readout
   const on = { 1: true, 2: true, 3: true, 4: true };
@@ -42,7 +42,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   let w = 0, h = 0, mouseInside = false, active = 1;
   // Each channel has one setting from 0 to 1 that the pointer changes: sine frequency, CAN bit rate, ring frequency, voice pitch
   const pos = { 1: 0.62, 2: 0.5, 3: 0.5, 4: 0.5 }, target = { ...pos };
-  const ROW = { 1: 0.42, 2: 0.9, 3: 0.16, 4: 0.7 }; // where each trace sits, as a share of the height
+  const ROW = { 1: 0.47, 2: 0.9, 3: 0.16, 4: 0.7 }; // where each trace sits, as a share of the height
   const NAME = { 1: "Sine frequency", 2: "CAN bit rate", 3: "Ring frequency", 4: "Voice pitch" };
   const nameEl = document.getElementById("meas-name");
   let t = 0, last = 0, raf = 0, visible = true, stopped = reduceMotion;
@@ -227,7 +227,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   if (dishEl) new IntersectionObserver(async ([e], io) => {
     if (!e.isIntersecting) return;
     io.disconnect();
-    try { (await import("./vendor/drawings-contact.js?v=2")).transmitter(dishEl, { theme: "dark", label: "A telegraph key wired to a radio mast: press it, and the signal goes out." }); }
+    try { (await import("./vendor/drawings-contact.js?v=2")).transmitter(dishEl, { theme: "light", label: "A telegraph key wired to a radio mast: press it, and the signal goes out." }); }
     catch { dishEl.remove(); }
   }, { rootMargin: "300px" }).observe(dishEl);
 
