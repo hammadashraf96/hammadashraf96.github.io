@@ -69,7 +69,7 @@ strong { font-weight: 640; }
 .bench.on canvas.board { opacity: 1; }
 .bench .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); grid-template-rows: 1fr auto; min-height: clamp(36rem, calc(100svh - 5.1rem), 56rem); pointer-events: none; }
 .bench .say { align-self: center; padding-block: 1.5rem 3rem; display: grid; gap: 1.5rem; justify-items: start; }
-.bench .say h1 { font-size: clamp(2.7rem, 1rem + 4.5vw, 5rem); }
+.bench .say h1 { font-size: clamp(2.7rem, 1rem + 4.5vw, 5rem); } @media (min-width: 60.01rem) and (min-height: 54.01rem) { .bench .say h1 { max-width: 6em; } }
 .bench a, .bench button, .readout { pointer-events: auto; }
 .stage { grid-column: 2; margin: 4rem -1.5rem .5rem 1.5rem; min-height: 20rem; }
 .readout { grid-column: 1 / -1; display: grid; grid-template-columns: 15rem minmax(0, 1fr) auto; gap: 1.5rem; align-items: center; padding: .75rem 1rem .75rem .75rem; margin-bottom: 1.5rem; background: var(--plate); border-radius: var(--r); box-shadow: 0 0 0 1px var(--hair), 0 1px 2px rgb(18 22 28 / .06), 0 12px 32px -16px rgb(18 22 28 / .3); }
@@ -193,3 +193,7 @@ form label { display: grid; gap: .4rem; font-weight: 600; } form input, form tex
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; } }
 @media (forced-colors: active) { .top li a[aria-current]::after { background: Highlight; } }
+/* A link to one project shows it with the page around it, not cut off at the top */
+.project { scroll-margin-top: 100vh; outline: none; } @media (max-width: 60rem) { .project { scroll-margin-top: 9.5rem; } }
+/* Low laptop screens: the whole bench still fits */
+@media (max-height: 54rem) and (min-width: 60.01rem) { .bench .say { gap: 1.1rem; padding-block: .5rem 1.25rem; } .bench .say h1 { font-size: clamp(2.6rem, min(8.2svh, 4.6vw), 4.2rem); } .bench .say .lead { font-size: 1.12rem; } .readout { margin-bottom: 1rem; } .readout canvas { height: 4.25rem; } .stage { min-height: 0; } }
