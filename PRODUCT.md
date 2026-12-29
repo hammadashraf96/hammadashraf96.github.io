@@ -1,7 +1,5 @@
 # Product
 
-<!-- impeccable:product-schema 1 -->
-
 ## Platform
 
 web
@@ -22,10 +20,10 @@ Six pages reached by tabs: Home, About, Skills, Experience, Projects, Contact. V
 - Plain HTML, CSS and JavaScript on GitHub Pages; no framework, no build step.
 - Every tab is its own page (standing user rule); interactive pickers instead of long scrolls.
 - Every linked project appears on projects.html with a screenshot (img/<site>.webp, 1200x750) taken from its live site.
-- Each site uses its own private line drawings, never ones published in Linework, and never the same drawing twice across sites.
-- Motion honours prefers-reduced-motion; the shared motion layer (motion.css/js, 404.js) stays.
+- Every drawing, script and idea on the site is original to it. No theme, template or library from anyone else; fonts are the only exception.
+- Motion honours prefers-reduced-motion.
 - Never link or mention private employer tools.
-- The home page's signature is a working four-channel oscilloscope (Sine, CAN bus, Ring-down, Voice).
+- The home page's signature is the board under test: every project is a part, and two probes read whichever one you point at.
 
 ## Brand Commitments
 Name: Hammad Ashraf. Voice: plain, first person, specific, no hype. Public email hammadashraf96@gmail.com and github.com/hammadashraf96 are the only contact details.

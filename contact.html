@@ -2,66 +2,58 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact | Hammad Ashraf</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Hammad Ashraf, Test &amp; Validation Engineer</title>
   <meta name="description" content="Send a message to Hammad Ashraf." />
   <meta name="author" content="Hammad Ashraf" />
-  <meta name="theme-color" content="#ece2cc" />
+  <meta name="theme-color" content="#e9ebec" />
   <meta property="og:title" content="Hammad Ashraf, Test &amp; Validation Engineer" />
   <meta property="og:description" content="Hardware bring-up, ATE platforms, flying probe and the automation that ties them together." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://hammadashraf96.github.io/" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="preload" href="assets/fonts/barlow-700-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=mission4" />
-  <link rel="stylesheet" href="motion.css?v=1" />
+  <meta property="og:url" content="https://hammadashraf96.github.io/contact.html" />
+  <meta property="og:image" content="https://hammadashraf96.github.io/img/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=board1" />
+  <script type="module" src="js/contact.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="top container" id="nav">
+  <header class="top wrap">
     <a class="brand" href="index.html">Hammad Ashraf</a>
-    <nav aria-label="Pages"><div class="tabs"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a></div><a class="cta" href="contact.html" aria-current="page">Get in touch</a></nav>
+    <nav aria-label="Pages"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="experience.html">Experience</a></li><li><a href="projects.html">Projects</a></li></ul></nav>
+    <a class="btn" href="contact.html" aria-current="page">Get in touch</a>
   </header>
-
-    <main id="main">
-    <section class="page container">
-      <div class="contact-wrap">
-        <div>
-          <h1 class="title">Send a <span class="ghost">signal</span></h1>
-          <p class="lead">Hiring, collaborating, or curious about a project? Drop a message and it lands straight in my inbox.</p>
-          <ul class="contact-links">
-            <li><a href="mailto:hammadashraf96@gmail.com">hammadashraf96@gmail.com</a> <button type="button" class="copy-btn" data-copy="hammadashraf96@gmail.com" aria-label="Copy the email address">Copy</button></li>
-            <li><a href="https://github.com/hammadashraf96" target="_blank" rel="noopener">github.com/hammadashraf96</a></li>
+  <main id="main">
+    <div class="page wrap">
+      <div class="send">
+        <section class="hello">
+          <h1>Send me a message</h1>
+          <p class="lead">Hiring, working together, curious about a project, or want to use something I made? It goes straight to my inbox.</p>
+          <ul class="ways">
+            <li><a href="mailto:hammadashraf96@gmail.com">hammadashraf96@gmail.com</a><button class="btn" type="button" data-copy="hammadashraf96@gmail.com">Copy</button></li>
+            <li><a href="https://github.com/hammadashraf96">github.com/hammadashraf96</a></li>
           </ul>
-          <div class="figure-line" id="dish"></div>
-        </div>
-        <form class="form" id="contact-form" novalidate>
-          <div class="row">
-            <label>Name<input name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Your name" /></label>
-            <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200" placeholder="you@company.com" /></label>
+        </section>
+        <form id="contact-form" novalidate>
+          <div class="pair">
+            <label>Name<input name="name" type="text" autocomplete="name" required maxlength="100" /></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200" /></label>
           </div>
-          <label>Subject<input name="subject" type="text" required maxlength="150" placeholder="What's this about?" /></label>
-          <label>Message<textarea name="message" rows="6" required maxlength="5000" placeholder="Tell me a bit more"></textarea></label>
-          <input type="text" name="company_website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <div class="form-foot">
-            <button class="btn btn--primary" type="submit" id="send-btn">Send message</button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          </div>
+          <label>Subject<input name="subject" type="text" required maxlength="150" /></label>
+          <label>Message<textarea name="message" rows="5" required maxlength="5000"></textarea></label>
+          <figure class="uart"><canvas id="wire" aria-hidden="true"></canvas><figcaption>What you type, as bits on a wire. Nothing leaves this page until you press Send.</figcaption></figure>
+          <input type="text" name="company_website" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="foot-row"><button class="btn go" type="submit" id="send-btn">Send message</button><p class="said" id="form-status" role="status"></p></div>
         </form>
       </div>
-    </section>
-  </main>
-
-  <footer class="foot">
-    <div class="container foot-in">
-      <p class="foot-big">Have a board that needs testing?<br /><span class="ghost">Let’s talk.</span></p>
-      <a class="cta" href="contact.html">Get in touch</a>
-      <p class="foot-note"><span>© <span id="year">2026</span> Hammad Ashraf. Hand-built in HTML, CSS and JavaScript.</span><span>Line drawings: my own, drawn on the <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">Hairline</a> engine. Code on <a href="https://github.com/hammadashraf96" target="_blank" rel="noopener">GitHub</a>.</span></p>
     </div>
-  </footer>
-
-  <script src="main.js?v=mission2" defer></script>
-  <script src="motion.js?v=2" defer></script>
+  </main>
+  <footer class="foot"><div class="wrap">
+    <p>© <span data-year>2026</span> Hammad Ashraf. Please <a href="contact.html?subject=Permission%20to%20use%20your%20work">ask me</a> before you use any of it.</p>
+    <p><a href="mailto:hammadashraf96@gmail.com">hammadashraf96@gmail.com</a></p>
+    <p><a href="https://github.com/hammadashraf96">GitHub</a></p>
+  </div></footer>
 </body>
 </html>

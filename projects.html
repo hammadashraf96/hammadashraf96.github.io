@@ -2,132 +2,93 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects | Hammad Ashraf</title>
-  <meta name="description" content="Hammad Ashraf, Test &amp; Validation Engineer: projects, with live sites and code." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects by Hammad Ashraf, Test &amp; Validation Engineer</title>
+  <meta name="description" content="Work tools that saved real hours, and side projects where hardware meets AI." />
   <meta name="author" content="Hammad Ashraf" />
-  <meta name="theme-color" content="#ece2cc" />
+  <meta name="theme-color" content="#e9ebec" />
   <meta property="og:title" content="Hammad Ashraf, Test &amp; Validation Engineer" />
   <meta property="og:description" content="Hardware bring-up, ATE platforms, flying probe and the automation that ties them together." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://hammadashraf96.github.io/" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="preload" href="assets/fonts/barlow-700-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=mission4" />
-  <link rel="stylesheet" href="motion.css?v=1" />
+  <meta property="og:url" content="https://hammadashraf96.github.io/projects.html" />
+  <meta property="og:image" content="https://hammadashraf96.github.io/img/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=board1" />
+  <script type="module" src="js/projects.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="top container" id="nav">
+  <header class="top wrap">
     <a class="brand" href="index.html">Hammad Ashraf</a>
-    <nav aria-label="Pages"><div class="tabs"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="experience.html">Experience</a><a href="projects.html" aria-current="page">Projects</a></div><a class="cta" href="contact.html">Get in touch</a></nav>
+    <nav aria-label="Pages"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="experience.html">Experience</a></li><li><a href="projects.html" aria-current="page">Projects</a></li></ul></nav>
+    <a class="btn" href="contact.html">Get in touch</a>
   </header>
-
-    <main id="main">
-    <section class="page container">
-      <h1 class="title">Things <span class="ghost">I’ve built</span></h1>
-      <p class="lead">Work tools that saved real hours, and side projects where hardware meets AI. Pick one to open it.</p>
-      <div class="filters" role="group" aria-label="Filter projects">
-        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" class="filter" data-filter="hardware" aria-pressed="false">Hardware</button>
-        <button type="button" class="filter" data-filter="automation" aria-pressed="false">Automation</button>
-        <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI</button>
-      </div>
-      <div class="projects side" data-pick="Projects">
-        <article class="project" id="rf-test-lab" data-name="RF Test Lab" data-tags="hardware">
-          <a class="shot" href="https://hammadashraf96.github.io/rf-test-lab/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/rf-test-lab.webp?v=2" alt="" width="1200" height="750" /></a>
-          <div class="p-name"><h2 class="sub">RF Test Lab</h2><p class="status">Public</p></div>
-          <p class="p-body">Browser simulators for learning the oscilloscope, TDR, VNA and RLC circuits. You calibrate, probe and measure as on a bench, and exercises with random values check your answers and show the working.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>JavaScript</li><li>Canvas</li><li>HTML/CSS</li></ul><div class="links"><a href="https://hammadashraf96.github.io/rf-test-lab/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/hammadashraf96/rf-test-lab" target="_blank" rel="noopener">Code</a></div></div>
+  <main id="main">
+    <div class="page wrap">
+      <header><h1>Things I’ve built</h1><p class="lead">Work tools that saved real hours, and side projects where hardware meets AI.</p></header>
+      <div class="filters tabs" role="group" aria-label="Show"><button class="tab" type="button" data-filter="all" aria-pressed="true">All</button><button class="tab" type="button" data-filter="hardware" aria-pressed="false">Hardware</button><button class="tab" type="button" data-filter="automation" aria-pressed="false">Automation</button><button class="tab" type="button" data-filter="ai" aria-pressed="false">AI</button></div>
+      <section class="bay" id="bay" data-pick="Projects">
+        <article class="project" id="youtube-explainer-pipeline" data-name="YouTube Explainer Pipeline" data-tags="automation ai" style="--bg:#1c1b18;--fg:#f6f1e4;--hit:#e6ff3f;--on-hit:#1c1b18">
+          <a class="shot" href="https://hammadashraf96.github.io/autotube/" tabindex="-1" aria-hidden="true"><img src="img/autotube.webp?v=9" alt="" width="1200" height="750" /></a>
+          <div class="about"><p class="ref kind"><span>U1</span><span>Active</span></p><h2>YouTube Explainer Pipeline</h2><p>A pipeline that runs on my own laptop with an 8 GB GPU. It takes a script through narration, animated scenes, render, checks and upload, and saves its place at every step. No cloud generation and no paid APIs.</p><p class="with">Remotion, Kokoro TTS, Whisper, ComfyUI, Claude Code</p><p class="row"><a class="btn" href="https://hammadashraf96.github.io/autotube/">Project page<span class="away"> of YouTube Explainer Pipeline</span></a></p></div>
         </article>
-        <article class="project" id="utter" data-name="Utter" data-tags="automation ai">
-          <a class="shot" href="https://hammadashraf96.github.io/utter/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/utter.webp?v=2" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h2 class="sub">Utter</h2><p class="status">Public</p></div>
-          <p class="p-body">Free push-to-talk dictation: hold a key, speak, and clean text is typed into any app. Whisper runs on-device, so audio never leaves the machine. A tray app for Windows, a Mac menu bar app and an iPhone keyboard, with optional Claude polish.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Python</li><li>faster-whisper</li><li>Swift</li><li>WhisperKit</li><li>Claude API</li></ul><div class="links"><a href="https://hammadashraf96.github.io/utter/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/hammadashraf96/utter" target="_blank" rel="noopener">Code</a></div></div>
+        <article class="project" id="linework" data-name="Linework" data-tags="ai" style="--bg:#e4e7e2;--fg:#16181c;--hit:#c9202b;--on-hit:#ffffff">
+          <a class="shot" href="https://hammadashraf96.github.io/linework/" tabindex="-1" aria-hidden="true"><img src="img/linework.webp?v=9" alt="" width="1200" height="750" loading="lazy" /></a>
+          <div class="about"><p class="ref kind"><span>DS1</span><span>Live</span></p><h2>Linework</h2><p>A hundred and fifty-five original drawings for web pages that move when you point at them: a door swings open, a balance tips, words run away. No framework, and a Claude Code skill that picks the right one and adds it to a page.</p><p class="with">TypeScript, SVG, Canvas, Claude Code plugin</p><p class="row"><a class="btn" href="https://hammadashraf96.github.io/linework/">Live site<span class="away"> of Linework</span></a><a class="btn" href="https://github.com/hammadashraf96/linework">Code<span class="away"> of Linework</span></a></p></div>
         </article>
-        <article class="project" id="linework" data-name="Linework" data-tags="ai">
-          <a class="shot" href="https://hammadashraf96.github.io/linework/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/linework.webp?v=3" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h2 class="sub">Linework</h2><p class="status">Public</p></div>
-          <p class="p-body">A hundred original isometric line drawings for web pages that move when you point at them: a door swings open, a form fills in, a balance tips. 10 to 22 KB each gzipped, no framework, with a Claude Code skill that picks the right drawing and adds it to a page.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>TypeScript</li><li>SVG</li><li>esbuild</li><li>Claude Code plugin</li></ul><div class="links"><a href="https://hammadashraf96.github.io/linework/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/hammadashraf96/linework" target="_blank" rel="noopener">Code</a></div></div>
+        <article class="project" id="jarvis-pendant" data-name="Jarvis Pendant" data-tags="hardware ai" style="--bg:#0c2f2f;--fg:#e6faf5;--hit:#4fe0c0;--on-hit:#0c2f2f">
+          <div class="model"><img src="img/parts/jarvis-pendant-large.webp" alt="" width="700" height="700" loading="lazy" /></div>
+          <div class="about"><p class="ref kind"><span>U2</span><span>Prototype</span></p><h2>Jarvis Pendant</h2><p>A touch-to-talk ESP32-S3 wearable that plans your day, buzzes reminders and keeps you on top of work email, with Claude as the brain. I wrote the firmware and the FastAPI backend, and 3D printed the enclosure.</p><p class="with">ESP32-S3, M5Stack, PlatformIO, FastAPI, Claude, OpenSCAD</p></div>
         </article>
-        <article class="project" id="3d-designs" data-name="3D Designs" data-tags="ai">
-          <a class="shot" href="https://hammadashraf96.github.io/3d-designs/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/3d-designs.webp?v=2" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h2 class="sub">3D Designs</h2><p class="status">Public</p></div>
-          <p class="p-body">3D models built from short scripts, which you can spin and download. Describe an object and Claude writes the script on your own API key, or pick a place on the map and it is built from OpenStreetMap.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>JavaScript</li><li>three.js</li><li>WebAssembly</li><li>Claude API</li></ul><div class="links"><a href="https://hammadashraf96.github.io/3d-designs/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/hammadashraf96/3d-designs" target="_blank" rel="noopener">Code</a></div></div>
+        <article class="project" id="utter" data-name="Utter" data-tags="automation ai" style="--bg:#086a60;--fg:#ffffff;--hit:#ffffff;--on-hit:#086a60">
+          <a class="shot" href="https://hammadashraf96.github.io/utter/" tabindex="-1" aria-hidden="true"><img src="img/utter.webp?v=9" alt="" width="1200" height="750" loading="lazy" /></a>
+          <div class="about"><p class="ref kind"><span>MK1</span><span>Live</span></p><h2>Utter</h2><p>Free push-to-talk dictation: hold a key, speak, and clean text is typed into any app. Whisper runs on your own device, so the audio never leaves it. There is a tray app for Windows, a Mac menu bar app and an iPhone keyboard, with optional polish from Claude.</p><p class="with">Python, faster-whisper, Swift, WhisperKit, Claude API</p><p class="row"><a class="btn" href="https://hammadashraf96.github.io/utter/">Live site<span class="away"> of Utter</span></a><a class="btn" href="https://github.com/hammadashraf96/utter">Code<span class="away"> of Utter</span></a></p></div>
         </article>
-        <article class="project" id="daylong" data-name="Daylong" data-tags="ai">
-          <a class="shot" href="https://hammadashraf96.github.io/daylong/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/daylong.webp?v=1" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h2 class="sub">Daylong</h2><p class="status">Public</p></div>
-          <p class="p-body">One day told in eight short looping films, drawn in code with generated sound. Every film starts and ends on the same yellow disc, so any film cuts to any other. It also has a beat finder for any song, and twelve templates, such as photos that change on the beat, a logo reveal and a sale: add your own words, pictures and sound, then save a video or a file for your website.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>JavaScript</li><li>Canvas</li><li>Web Audio</li><li>ffmpeg</li></ul><div class="links"><a href="https://hammadashraf96.github.io/daylong/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/hammadashraf96/daylong" target="_blank" rel="noopener">Code</a></div></div>
+        <article class="project" id="fpy-failure-tracking-db" data-name="FPY Failure Tracking DB" data-tags="automation" style="--bg:#1f3042;--fg:#eaf2fa;--hit:#8fc7ff;--on-hit:#14202d">
+          <div class="model"><img src="img/parts/fpy-failure-tracking-db-large.webp" alt="" width="700" height="700" loading="lazy" /></div>
+          <div class="about"><p class="ref kind"><span>U3</span><span>Made for work</span></p><h2>FPY Failure Tracking DB</h2><p>A SQL database that replaced tracking on paper. It holds defect type, date code, rework and scrap cause for every board, and shows first-pass yield and Pareto charts in real time.</p><p class="with">SQL, Python, Pareto</p></div>
         </article>
-        <article class="project" id="youtube-explainer-pipeline" data-name="YouTube Explainer Pipeline" data-tags="automation ai">
-          <a class="shot" href="https://hammadashraf96.github.io/autotube/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/autotube.webp?v=2" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h2 class="sub">YouTube Explainer Pipeline</h2><p class="status">Active</p></div>
-          <p class="p-body">A local, checkpointed pipeline that goes from script to narration, animated scenes, render, QA and upload, on one laptop with an 8 GB GPU. No cloud generation and no paid APIs.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Remotion</li><li>Kokoro TTS</li><li>Whisper</li><li>ComfyUI</li><li>Claude Code</li></ul><div class="links"><a href="https://hammadashraf96.github.io/autotube/" target="_blank" rel="noopener">Project page</a></div></div>
+        <article class="project" id="3d-designs" data-name="3D Designs" data-tags="ai" style="--bg:#262a31;--fg:#ffffff;--hit:#ff8133;--on-hit:#1a1d22">
+          <a class="shot" href="https://hammadashraf96.github.io/3d-designs/" tabindex="-1" aria-hidden="true"><img src="img/3d-designs.webp?v=9" alt="" width="1200" height="750" loading="lazy" /></a>
+          <div class="about"><p class="ref kind"><span>HS1</span><span>Live</span></p><h2>3D Designs</h2><p>3D models built from short scripts, which you can spin and download. Describe an object and Claude writes the script on your own API key, or pick a place on the map and it is built with its real land heights.</p><p class="with">JavaScript, three.js, Leaflet, Claude API</p><p class="row"><a class="btn" href="https://hammadashraf96.github.io/3d-designs/">Live site<span class="away"> of 3D Designs</span></a><a class="btn" href="https://github.com/hammadashraf96/3d-designs">Code<span class="away"> of 3D Designs</span></a></p></div>
         </article>
-        <article class="project" id="math-helper" data-name="Math Helper" data-tags="ai">
-          <a class="shot" href="https://hammadashraf96.github.io/math-helper/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/math-helper.webp?v=2" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h2 class="sub">Math Helper</h2><p class="status">Public</p></div>
-          <p class="p-body">Snap a photo of any math problem and get a step-by-step solution, with structured lessons, practice quizzes and a saved-problem library.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Claude API</li></ul><div class="links"><a href="https://hammadashraf96.github.io/math-helper/" target="_blank" rel="noopener">Preview</a><a href="https://github.com/hammadashraf96/math-helper" target="_blank" rel="noopener">Code</a></div></div>
+        <article class="project" id="human-snap-tracker" data-name="Human Snap Tracker" data-tags="hardware" style="--bg:#541029;--fg:#ffe9ee;--hit:#ff9db2;--on-hit:#3a081b">
+          <div class="model"><img src="img/parts/human-snap-tracker-large.webp" alt="" width="700" height="700" loading="lazy" /></div>
+          <div class="about"><p class="ref kind"><span>BT1</span><span>Prototype</span></p><h2>Human Snap Tracker</h2><p>A personal biofeedback band. A Polar H10 streams heartbeats over Bluetooth; when heart-rate variability drops while you sit still, you get one silent buzz on the wrist. One button teaches it which cues were right.</p><p class="with">nRF52840, ESP32-S3, BLE, Bleak, Python, HRV, Haptics</p></div>
         </article>
-        <article class="project" id="english-test-practice" data-name="English Test Practice" data-tags="">
-          <a class="shot" href="https://hammadashraf96.github.io/english-test-practice/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/english-test-practice.webp?v=2" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h2 class="sub">English Test Practice</h2><p class="status">Public</p></div>
-          <p class="p-body">A free practice site for every current English proficiency test question type. It has a full timed mock test covering all 13 question types, with an estimated 10 to 160 score and eight subscores, rubric grading with feedback on writing and speaking, and 674 grammar drills. It runs entirely in the browser with no backend, using the Web Speech API for the listening and speaking tasks.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>JavaScript</li><li>HTML/CSS</li><li>Web Speech API</li><li>GitHub Pages</li></ul><div class="links"><a href="https://hammadashraf96.github.io/english-test-practice/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/hammadashraf96/english-test-practice" target="_blank" rel="noopener">Code</a></div></div>
+        <article class="project" id="math-helper" data-name="Math Helper" data-tags="ai" style="--bg:#1b46c9;--fg:#ffffff;--hit:#ffd94a;--on-hit:#14214f">
+          <a class="shot" href="https://hammadashraf96.github.io/math-helper/" tabindex="-1" aria-hidden="true"><img src="img/math-helper.webp?v=9" alt="" width="1200" height="750" loading="lazy" /></a>
+          <div class="about"><p class="ref kind"><span>DS2</span><span>Live preview</span></p><h2>Math Helper</h2><p>Take a photo of any math problem and get the solution step by step, with lessons, practice quizzes and a library of the problems you saved.</p><p class="with">React Native, Expo, TypeScript, Claude API</p><p class="row"><a class="btn" href="https://hammadashraf96.github.io/math-helper/">Preview<span class="away"> of Math Helper</span></a><a class="btn" href="https://github.com/hammadashraf96/math-helper">Code<span class="away"> of Math Helper</span></a></p></div>
         </article>
-        <article class="project" id="job-agent" data-name="Job Agent" data-tags="automation ai">
-          <a class="shot" href="https://hammadashraf96.github.io/job-agent" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/job-agent.webp?v=6" alt="" width="1200" height="750" loading="lazy" /></a>
-          <div class="p-name"><h2 class="sub">Job Agent</h2><p class="status">Public</p></div>
-          <p class="p-body">Finds live openings on company job boards, scores them against your resume right in the browser, builds a one-page Word resume for the job, and helps write and fill in the application. A desktop version in Python does the whole route by itself each morning.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>JavaScript</li><li>Python</li><li>Playwright</li><li>Claude API</li></ul><div class="links"><a href="https://hammadashraf96.github.io/job-agent" target="_blank" rel="noopener">Run it</a><a href="https://github.com/hammadashraf96/job-agent" target="_blank" rel="noopener">Code</a></div></div>
+        <article class="project" id="english-test-practice" data-name="English Test Practice" data-tags="ai" style="--bg:#d8ccf6;--fg:#1d1436;--hit:#1d1436;--on-hit:#ffe14a">
+          <a class="shot" href="https://hammadashraf96.github.io/english-test-practice/" tabindex="-1" aria-hidden="true"><img src="img/english-test-practice.webp?v=9" alt="" width="1200" height="750" loading="lazy" /></a>
+          <div class="about"><p class="ref kind"><span>SW2</span><span>Live</span></p><h2>English Test Practice</h2><p>A free practice site for every question type in the current English proficiency test. It has about 12,000 practice questions, 782 grammar drills and a full timed mock test with an estimated 10 to 160 score, and it gives feedback on writing and speaking. It all runs in your browser.</p><p class="with">JavaScript, HTML/CSS, Web Speech API</p><p class="row"><a class="btn" href="https://hammadashraf96.github.io/english-test-practice/">Live site<span class="away"> of English Test Practice</span></a><a class="btn" href="https://github.com/hammadashraf96/english-test-practice">Code<span class="away"> of English Test Practice</span></a></p></div>
         </article>
-        <article class="project" id="test-report-automation" data-name="Test Report Automation" data-tags="automation">
-          
-          <div class="p-name"><h2 class="sub">Test Report Automation</h2><p class="status">At work</p></div>
-          <p class="p-body">Engineers spent minutes per board hand-fixing formatted test reports. One Python script made it a single click, later extended with a REST API file search across three networked machines.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>Python</li><li>REST API</li></ul></div>
+        <article class="project" id="daylong" data-name="Daylong" data-tags="ai" style="--bg:#0d5437;--fg:#ffffff;--hit:#ffd21f;--on-hit:#0c2e20">
+          <a class="shot" href="https://hammadashraf96.github.io/daylong/" tabindex="-1" aria-hidden="true"><img src="img/daylong.webp?v=9" alt="" width="1200" height="750" loading="lazy" /></a>
+          <div class="about"><p class="ref kind"><span>LD1</span><span>Live</span></p><h2>Daylong</h2><p>One day told in eight short looping films, drawn in code with generated sound. Every film starts and ends on the same yellow disc, so any film cuts to any other. It also has a beat finder for any song and twelve templates you can fill with your own words, pictures and sound, then save as a video.</p><p class="with">JavaScript, Canvas, Web Audio, ffmpeg</p><p class="row"><a class="btn" href="https://hammadashraf96.github.io/daylong/">Live site<span class="away"> of Daylong</span></a><a class="btn" href="https://github.com/hammadashraf96/daylong">Code<span class="away"> of Daylong</span></a></p></div>
         </article>
-        <article class="project" id="fpy-failure-tracking-db" data-name="FPY Failure Tracking DB" data-tags="automation">
-          
-          <div class="p-name"><h2 class="sub">FPY Failure Tracking DB</h2><p class="status">At work</p></div>
-          <p class="p-body">Replaced a paper tracking process with a SQL database capturing defect type, date code, rework and scrap cause per board, powering real-time first-pass-yield monitoring and Pareto analysis.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>SQL</li><li>Python</li><li>Pareto</li></ul></div>
+        <article class="project" id="rf-test-lab" data-name="RF Test Lab" data-tags="hardware" style="--bg:#0e2a5e;--fg:#eaf2ff;--hit:#9fd0ff;--on-hit:#0b1d40">
+          <a class="shot" href="https://hammadashraf96.github.io/rf-test-lab/" tabindex="-1" aria-hidden="true"><img src="img/rf-test-lab.webp?v=9" alt="" width="1200" height="750" loading="lazy" /></a>
+          <div class="about"><p class="ref kind"><span>J2</span><span>Live</span></p><h2>RF Test Lab</h2><p>Browser simulators for learning the oscilloscope, TDR, VNA and RLC circuits. You calibrate, probe and measure as on a bench, and exercises with random values check your answers and show the working.</p><p class="with">JavaScript, Canvas, HTML/CSS</p><p class="row"><a class="btn" href="https://hammadashraf96.github.io/rf-test-lab/">Live site<span class="away"> of RF Test Lab</span></a><a class="btn" href="https://github.com/hammadashraf96/rf-test-lab">Code<span class="away"> of RF Test Lab</span></a></p></div>
         </article>
-        <article class="project" id="jarvis-pendant" data-name="Jarvis Pendant" data-tags="hardware ai">
-          
-          <div class="p-name"><h2 class="sub">Jarvis Pendant</h2><p class="status">Prototype</p></div>
-          <p class="p-body">A touch-to-talk ESP32-S3 wearable that plans your day, buzzes reminders and keeps you on top of work email, with Claude as the brain. Custom firmware, a FastAPI backend and a 3D-printed enclosure.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>ESP32-S3</li><li>M5Stack</li><li>PlatformIO</li><li>FastAPI</li><li>Claude</li><li>OpenSCAD</li></ul></div>
+        <article class="project" id="job-agent" data-name="Job Agent" data-tags="automation ai" style="--bg:#bfe0f7;--fg:#0d2236;--hit:#0d2236;--on-hit:#ffd84a">
+          <a class="shot" href="https://hammadashraf96.github.io/job-agent/" tabindex="-1" aria-hidden="true"><img src="img/job-agent.webp?v=9" alt="" width="1200" height="750" loading="lazy" /></a>
+          <div class="about"><p class="ref kind"><span>J1</span><span>Live</span></p><h2>Job Agent</h2><p>Finds live openings on company job boards, scores them against your resume right in the browser, builds a one-page Word resume for the job, and helps write and fill in the application. A desktop version in Python does the whole route by itself each morning.</p><p class="with">JavaScript, Python, Playwright, Claude API</p><p class="row"><a class="btn" href="https://hammadashraf96.github.io/job-agent/">Run it<span class="away"> of Job Agent</span></a><a class="btn" href="https://github.com/hammadashraf96/job-agent">Code<span class="away"> of Job Agent</span></a></p></div>
         </article>
-        <article class="project" id="human-snap-tracker" data-name="Human Snap Tracker" data-tags="hardware">
-          
-          <div class="p-name"><h2 class="sub">Human Snap Tracker</h2><p class="status">Prototype</p></div>
-          <p class="p-body">A personal biofeedback band. A Polar H10 streams heartbeats over BLE; when heart-rate variability drops while you sit still, you get one silent wrist buzz. One button teaches it which cues were right.</p>
-          <div class="p-foot"><ul class="stack" aria-label="Built with"><li>nRF52840</li><li>ESP32-S3</li><li>BLE, Bleak</li><li>Python</li><li>HRV</li><li>Haptics</li></ul></div>
+        <article class="project" id="test-report-automation" data-name="Test Report Automation" data-tags="automation" style="--bg:#a30f1c;--fg:#ffffff;--hit:#ffffff;--on-hit:#a30f1c">
+          <div class="model"><img src="img/parts/test-report-automation-large.webp" alt="" width="700" height="700" loading="lazy" /></div>
+          <div class="about"><p class="ref kind"><span>SW1</span><span>Made for work</span></p><h2>Test Report Automation</h2><p>Engineers spent minutes per board fixing formatted test reports by hand. One Python script made it a single click, and later grew a REST API file search across three networked machines.</p><p class="with">Python, REST API</p></div>
         </article>
-      </div>
-      <p class="next"><a class="btn" href="contact.html">Next: Contact</a></p>
-    </section>
-  </main>
-
-  <footer class="foot">
-    <div class="container foot-in">
-      <p class="foot-big">Have a board that needs testing?<br /><span class="ghost">Let’s talk.</span></p>
-      <a class="cta" href="contact.html">Get in touch</a>
-      <p class="foot-note"><span>© <span id="year">2026</span> Hammad Ashraf. Hand-built in HTML, CSS and JavaScript.</span><span>Line drawings: my own, drawn on the <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">Hairline</a> engine. Code on <a href="https://github.com/hammadashraf96" target="_blank" rel="noopener">GitHub</a>.</span></p>
+      </section>
     </div>
-  </footer>
-
-  <script src="pick.js?v=ember1"></script>
-  <script src="main.js?v=mission2" defer></script>
-  <script src="motion.js?v=2" defer></script>
+  </main>
+  <footer class="foot"><div class="wrap">
+    <p>© <span data-year>2026</span> Hammad Ashraf. Please <a href="contact.html?subject=Permission%20to%20use%20your%20work">ask me</a> before you use any of it.</p>
+    <p><a href="mailto:hammadashraf96@gmail.com">hammadashraf96@gmail.com</a></p>
+    <p><a href="https://github.com/hammadashraf96">GitHub</a></p>
+  </div></footer>
 </body>
 </html>

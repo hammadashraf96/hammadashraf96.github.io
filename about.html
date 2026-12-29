@@ -2,60 +2,63 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About | Hammad Ashraf</title>
-  <meta name="description" content="Hammad Ashraf, Test &amp; Validation Engineer: background, platforms and education." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Hammad Ashraf, Test &amp; Validation Engineer</title>
+  <meta name="description" content="Hammad Ashraf works across hardware bring-up, PCBA test fixtures, root cause analysis and test automation." />
   <meta name="author" content="Hammad Ashraf" />
-  <meta name="theme-color" content="#ece2cc" />
+  <meta name="theme-color" content="#e9ebec" />
   <meta property="og:title" content="Hammad Ashraf, Test &amp; Validation Engineer" />
   <meta property="og:description" content="Hardware bring-up, ATE platforms, flying probe and the automation that ties them together." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://hammadashraf96.github.io/" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="preload" href="assets/fonts/barlow-700-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=mission4" />
-  <link rel="stylesheet" href="motion.css?v=1" />
+  <meta property="og:url" content="https://hammadashraf96.github.io/about.html" />
+  <meta property="og:image" content="https://hammadashraf96.github.io/img/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=board1" />
+  <script type="module" src="js/about.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="top container" id="nav">
+  <header class="top wrap">
     <a class="brand" href="index.html">Hammad Ashraf</a>
-    <nav aria-label="Pages"><div class="tabs"><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="skills.html">Skills</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a></div><a class="cta" href="contact.html">Get in touch</a></nav>
+    <nav aria-label="Pages"><ul><li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="experience.html">Experience</a></li><li><a href="projects.html">Projects</a></li></ul></nav>
+    <a class="btn" href="contact.html">Get in touch</a>
   </header>
-
-    <main id="main">
-    <section class="page container">
-      <h1 class="title">From the probe tip <span class="ghost">to the database</span></h1>
-      <div class="about-grid">
-        <div class="about-text" data-pick="About me">
-          <div data-name="At the bench"><p>I’m a validation and test engineer with hands-on experience across hardware bring-up, PCBA test fixture design, root cause analysis and test automation.</p></div>
-          <div data-name="Background"><p>My background spans <strong>ATE platforms</strong> (Advantest V93000 SOC/ASIC systems), <strong>flying probe</strong> (Acculogic FLS980Dxi), <strong>power electronics</strong> (inverters, DC-DC converters) and <strong>CAN bus integration</strong> on EV thermal management systems.</p></div>
-          <div data-name="Outside work"><p>Outside work I build things that sit on a wrist and talk to an AI: ESP32-S3 and nRF52840 wearables, BLE sensor pipelines, and Claude-powered tools that automate the boring parts of my day. I also make things anyone can use: an RF test lab that runs in the browser, 3D models you can spin, Utter, a free dictation app, Linework, line drawings for web pages that move when you point at them, and Daylong, eight short films drawn in code.</p></div>
+  <main id="main">
+    <div class="page wrap">
+      <header><h1>From the probe tip to the database</h1><p class="lead">One line runs through my work. Follow it.</p></header>
+      <section class="path plate" id="path" aria-label="How a failure becomes a number">
+        <div class="slide"><svg viewBox="0 0 975 220" role="img" aria-label="One continuous line that draws a probe, a wave, five steps down, a script window and a database"></svg></div>
+        <div id="stops" data-pick="Steps">
+          <div class="stop" data-name="Probe"><h2>Probe</h2><p>I design and look after the board fixtures for an Acculogic FLS980Dxi flying prober and the bench setups: pin mapping, probing strategy, and the documents that go with them.</p></div>
+          <div class="stop" data-name="Signal"><h2>Signal</h2><p>I debug and validate tester boards for Advantest V93000 systems with oscilloscopes and logic analyzers, and find the fault at board and signal level before anyone starts rework.</p></div>
+          <div class="stop" data-name="Five whys"><h2>Five whys</h2><p>When a board fails on the flying prober, I lead the root cause investigation. Asking why five times separates a hardware fault from a software one.</p></div>
+          <div class="stop" data-name="Script"><h2>Script</h2><p>I write Python for the slow parts. Fixing a formatted test report took an engineer several minutes a board; now it takes seconds.</p></div>
+          <div class="stop" data-name="Database"><h2>Database</h2><p>A SQL database I designed took over from paper. It records defects per board and shows first-pass yield and Pareto charts in real time.</p></div>
         </div>
-        <dl class="spec" aria-label="Spec sheet">
+      </section>
+      <div class="two">
+        <section class="prose" id="me" data-pick="About me">
+          <div class="prose" data-name="Background"><p class="lead">I came to test through power electronics.</p><p>I’m a validation and test engineer with hands-on experience across hardware bring-up, PCBA test fixture design, root cause analysis and test automation. Before Advantest I worked on inverters, DC-DC converters and CAN bus integration for EV thermal management systems.</p></div>
+          <div class="prose" data-name="Outside work"><p class="lead">I build things that sit on a wrist and talk to an AI.</p><p>ESP32-S3 and nRF52840 wearables, Bluetooth sensor pipelines, and tools that use Claude to take over the boring parts of my day. I also make things anyone can use: an RF test lab that runs in the browser, 3D models you can spin, a free dictation app, drawings that move when you point at them, and eight short films drawn in code.</p></div>
+        </section>
+        <dl class="facts">
           <div><dt>Role</dt><dd>Test &amp; Validation Engineer</dd></div>
           <div><dt>Current</dt><dd>Advantest, since May 2024</dd></div>
           <div><dt>Platforms</dt><dd>V93000 ATE, Acculogic flying probe</dd></div>
           <div><dt>Hardware</dt><dd>Power electronics, CAN, embedded</dd></div>
           <div><dt>Code</dt><dd>Python, C++, SQL</dd></div>
-          <div><dt>Education</dt><dd>EE degree (power electronics)<br />MS Computer Science</dd></div>
+          <div><dt>Education</dt><dd>EE degree (power electronics), MS Computer Science</dd></div>
         </dl>
       </div>
-      <p class="next"><a class="btn" href="skills.html">Next: Skills</a></p>
-    </section>
-  </main>
-
-  <footer class="foot">
-    <div class="container foot-in">
-      <p class="foot-big">Have a board that needs testing?<br /><span class="ghost">Let’s talk.</span></p>
-      <a class="cta" href="contact.html">Get in touch</a>
-      <p class="foot-note"><span>© <span id="year">2026</span> Hammad Ashraf. Hand-built in HTML, CSS and JavaScript.</span><span>Line drawings: my own, drawn on the <a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noopener">Hairline</a> engine. Code on <a href="https://github.com/hammadashraf96" target="_blank" rel="noopener">GitHub</a>.</span></p>
+      <p class="onward"><a class="btn go" href="skills.html">See my skills</a><a class="btn" href="contact.html">Send me a message</a></p>
     </div>
-  </footer>
-
-  <script src="pick.js?v=ember1"></script>
-  <script src="main.js?v=mission2" defer></script>
-  <script src="motion.js?v=2" defer></script>
+  </main>
+  <footer class="foot"><div class="wrap">
+    <p>© <span data-year>2026</span> Hammad Ashraf. Please <a href="contact.html?subject=Permission%20to%20use%20your%20work">ask me</a> before you use any of it.</p>
+    <p><a href="mailto:hammadashraf96@gmail.com">hammadashraf96@gmail.com</a></p>
+    <p><a href="https://github.com/hammadashraf96">GitHub</a></p>
+  </div></footer>
 </body>
 </html>

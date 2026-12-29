@@ -1,97 +1,34 @@
----
-name: Hammad Ashraf
-description: Test and validation engineer's portfolio, printed as a retro mission poster: cream stock, navy ink, one red sun, halftone.
-colors:
-  paper: "#ece2cc"
-  paper-panel: "#e4d8bf"
-  paper-raised: "#dccfb2"
-  line: "#c9bc9b"
-  ink: "#1a2240"
-  ink-soft: "#4a5070"
-  sun: "#e0451d"
-  red: "#b8320d"
-  red-hover: "#a82e0c"
-  trace-ochre: "#c98a1a"
-  trace-blue: "#5a6aa8"
-typography:
-  display:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "clamp(4.5rem, 9.6vw, 10rem)"
-    fontWeight: 700
-    lineHeight: 0.86
-    letterSpacing: "0.005em"
-  headline:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "clamp(3rem, 7vw, 6.5rem)"
-    fontWeight: 700
-    lineHeight: 0.88
-  title:
-    fontFamily: "Barlow, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.6rem"
-    fontWeight: 700
-    lineHeight: 1.1
-  body:
-    fontFamily: "Barlow, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "1.0625rem"
-    fontWeight: 400
-    lineHeight: 1.55
-  label:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "0.95rem"
-    fontWeight: 700
-    lineHeight: 1.35
-    letterSpacing: "0.14em"
-rounded:
-  pill: "99px"
-  panel: "20px"
-components:
-  button-primary:
-    backgroundColor: "{colors.red}"
-    textColor: "{colors.paper}"
-    rounded: "{rounded.pill}"
-    height: "50px"
-  button-outline:
-    backgroundColor: "transparent"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.pill}"
-    height: "50px"
-  tab-current:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
-  panel:
-    backgroundColor: "{colors.paper-panel}"
-    rounded: "{rounded.panel}"
----
+# Design
 
-# Mission poster
+**The idea:** the site is a test bench. My projects are parts on one circuit board, and the site does to them what I do at work: it puts a probe on them and reads the signal.
 
-## Overview
-The site reads as a retro space-agency poster for one engineer. The paper is cream stock with a faint halftone screen. Type is navy ink in tall condensed capitals, and one line of each headline is printed in red. On Home, the engineer is cropped waist-up and printed in navy halftone over a big red sun, with a dashed stamp in the corner and a navy band of platforms under him.
+## Look
 
-## Colors
-- **Paper** `#ece2cc` is the page; **paper-panel** `#e4d8bf` holds panels; **paper-raised** `#dccfb2` is hover.
-- **Ink** `#1a2240` is text, the current tab and the band (12:1 on paper). **Ink-soft** `#4a5070` is secondary text (6.1:1).
-- **Sun** `#e0451d` is the circle and large red type only (3.2:1, large text only). **Red** `#b8320d` is buttons and small red text (4.7:1 with paper).
-- Scope traces: sun, ochre `#c98a1a`, ink, blue `#5a6aa8`.
+| | |
+|---|---|
+| Page | Pale aluminium `#e9ebec`, with plates of `#f5f6f6` |
+| Ink | `#14171c`, softer text `#4a5059` |
+| The one loud colour | The red of the board, `#b5101f`, for the main button, the current page and anything live |
+| Screens | Near-black `#0e1216` with four channel colours: yellow, cyan, pink, green |
+| Headings and text | Archivo, slightly wide, tight |
+| Readings and part numbers | B612 Mono |
 
-## Typography
-Barlow Condensed 700 in capitals is used for display, headlines, the stamp and the band. Barlow 400/700 is used for reading text, buttons and tabs. The `.ghost` line of a headline is set in sun red.
+Gold belongs to the board alone. Each project opens in its own colours, never the site's.
 
-## Layout
-- One page per tab. The header is the brand, a pill of tabs (the current one in solid ink) and a red "Get in touch" pill.
-- Home: the headline and lead on the left, the portrait and sun in the middle, the stamp at top right, the platforms band below. On a phone, the stamp sits at the top right above the headline, and the portrait follows the buttons.
-- The portrait is img/me.webp: the rembg cut-out, treated as a navy two-ink halftone and cropped at the waist.
+## What makes each page its own
 
-## Components
-- **Buttons:** a red pill and an ink-outline pill. The header and footer pills end in a cream disc with a red arrow.
-- **Pickers:** the selected tab is solid ink with paper text.
-- **Stamp:** a 2px dashed ink box holding a red condensed figure and label lines.
-- **Band:** an ink strip with spaced condensed capitals; the first item is in light red.
+- **Home:** the board under test, drawn live.
+- **About:** one unbroken line that becomes a probe, a wave, five whys, a script and a database.
+- **Skills:** a four-channel scope you can turn; the red cursors measure what is on screen.
+- **Experience:** a CAN receiver set to the wrong speed. The frame, bit stuffing and checksum are real.
+- **Projects:** the parts from the board, one project at a time.
+- **Contact:** the message as bits on a wire while you type.
+- **Header:** the pages are pads on one trace, and the red pad slides along it from page to page.
 
-## Motion
-This is the shared motion layer: content slides between pages and the current-tab pill glides. Nothing moves under reduced motion.
+## Rules
 
-## Do and don't
-- Do keep red to the sun, one headline line, buttons and small marks.
-- Don't use the sun-red text colour below 24px. Use red there instead.
-- Don't add glows, gradients or shadows. This is flat print.
+- Every tab is its own page. Pick one thing at a time instead of a long scroll.
+- Things move because someone pointed, typed or pressed. The one tour that runs by itself has a stop button and ends as soon as someone takes over.
+- With reduced motion, nothing moves by itself.
+- Text contrast is at least 4.5 to 1, everything works from the keyboard, and targets are at least 44 pixels.
+- No made-up numbers, no testimonials, and nothing about private work tools.
